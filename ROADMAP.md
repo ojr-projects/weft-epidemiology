@@ -1,8 +1,8 @@
 # Master Roadmap & Kill-Gate Registry — `WEFT-Epidemiology`
 
 > **State at 2026-12-02 (Read This First After Restart or Compaction):**
-> - **Phase:** **Pass 0 Fixes Applied — HALTED FOR PASS-1 PRE-`CP0` VERIFICATION.** Pass 0 audited @ `4301018` (`docs/audit/AUDIT_LOG.md`: 9 `[BLOCKING]`, 3 `[WORDING]`). All 12 steers + DOI note have been fixed in planning documents (`docs/audit/HANDOFF_PASS1.md`), and O.J.R. approved the narrowed comparator/diagnostic debt-cap exemption (2026-12-02); zero `CP0` code or data downloads executed yet. Awaiting Claude Fable Pass-1 verification of Steers 1–12 before `CP0` begins.
-> - **AUDIT_DEBT:** `RED — HALT & REQUEST PASS-1 VERIFICATION` (`CP0` LOCKED until Steers 1–12 are verified closed by Fable / waived by O.J.R.).
+> - **Phase:** **`CP0` AUTHORIZED TO START.** Pass 1 audited @ `566f8de` (`docs/audit/AUDIT_LOG.md`): all 12 Pass-0 steers (`Steers 1–12` + DOI note) **VERIFIED CLOSED**; O.J.R. approved the narrowed comparator/diagnostic debt-cap exemption (`42c55d2`); ride-along `[WORDING]` Steers 13–14 fixed in planning docs and authorized by Claude Fable to close at `HANDOFF_CP0.md`.
+> - **AUDIT_DEBT:** `GREEN — CP0 AUTHORIZED` (see `AUDIT_STATE.md`).
 > - **Frozen Foundation Reference:** `../WEFT` @ `587df09` (`WEFT v1.0.0`, strictly read-only; never mutate tracked files in `../WEFT`). Used in Stage 1 strictly as a numerical parity oracle for uncorrelated diagonal weighted-ANOVA (`hoeffding.rs`).
 > - **Stage-1 Engine Pattern:** NumPy/SciPy Python Stage-1 prototypes (following `docs/META_PLAN.md` §2 Layer-1 Track 2/3/5 precedent; `weft-epidemiology` is a new post-Meta-Plan track outside original Tracks 01–09). **ZERO Rust forks** until `CP1` (including Gate 4) clears.
 > - **Standing Rule:** Zero CRISPR-Cas real-data analyses. Local macOS (10 cores / 16 GB RAM) hard ceiling `<= 8T / 1h`, `< 12 GB` RAM, `< 15 GB` raw scratch (escalate larger jobs to AWS EC2 spot).
@@ -30,7 +30,7 @@
 - [x] Initialize seed repository and commit/push immutable Pass-0 baseline (`4301018`).
 - [x] Claude Fable Pass-0 audit logged in `docs/audit/AUDIT_LOG.md` (Steers 1–12).
 - [x] Apply all 12 Pass-0 steer fixes across planning documents and write `docs/audit/HANDOFF_PASS1.md`.
-- [ ] **HALT (`AUDIT_DEBT = RED`):** Pass-0-fix snapshot & O.J.R. comparator/diagnostic exemption committed and pushed; wait for Claude Fable Pass-1 verification of Steers 1–12 before starting `CP0`.
+- [x] Claude Fable Pass-1 audit (`566f8de`) verified Steers 1–12 closed; O.J.R. recorded comparator/diagnostic exemption (`42c55d2`); ride-along `[WORDING]` Steers 13–14 fixed. **`CP0` cleared to start.**
 
 ### Checkpoint `CP0` — Live Data Verification, Atomic Clade-Blocked 3-Way Splits, Power Pre-Check & Gate 1 Null-Oracle Lock
 - [ ] Build and run committed live verification script (`pilot/cp0_verify_datasets.py` → `results/cp0_dataset_verification.{json,md}`) probing every candidate URL/DOI, file header, row count, core-SNP availability for `K_LRO`, MIC floor/ceiling censoring fractions, GISP cell counts (`n_10`, mosaic `mtrD`/`mtrp` counts against Wadsworth 2018), download size (`< 15 GB` budget), and transfer speed. Drop *S. pneumoniae* (or any arm) immediately if direct-download core SNPs + quantitative MICs exceed local limits or lack required fields.

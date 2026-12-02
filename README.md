@@ -19,7 +19,7 @@
 - **Compute Policy (Local macOS, 10 cores / 16 GB RAM):** Hard local ceiling `<= 8T / 1h`, `< 12 GB` RAM, `< 15 GB` raw scratch (tightened from `META_PLAN.md` §4.1's 24T WSL2 ceiling to avoid oversubscribing 10 cores). Any job exceeding local ceilings escalates to an AWS EC2 spot box.
 
 ## Governance & Live State
-- **Live Audit & Debt Status:** [`AUDIT_STATE.md`](AUDIT_STATE.md) *(Pass 0 audited @ `4301018`; all 12 steers addressed, awaiting Pass 1 verification)*
+- **Live Audit & Debt Status:** [`AUDIT_STATE.md`](AUDIT_STATE.md) *(Pass 1 audited @ `566f8de`: Steers 1–12 verified closed; O.J.R. exemption @ `42c55d2`; `CP0` authorized)*
 - **Master Roadmap & Kill Gates:** [`ROADMAP.md`](ROADMAP.md)
 - **Scientific Blueprint & Exact Math:** [`docs/BLUEPRINT.md`](docs/BLUEPRINT.md)
 - **Pre-Pass-0 Review Archive:** [`docs/PRE_PASS0_REVIEWS.md`](docs/PRE_PASS0_REVIEWS.md)
