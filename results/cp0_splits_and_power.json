@@ -1,0 +1,835 @@
+{
+  "generated_utc": "2026-12-02T18:38:44Z",
+  "mtb_cryptic": {
+    "split": {
+      "n_universe_phenotyped": 12494,
+      "distance": {
+        "n_positions": 406710,
+        "n_shared_positions": 142366,
+        "median_alt_per_isolate": 804.0,
+        "seconds": 17.9
+      },
+      "distance_definition": "position-level whole-genome SNP distance over all filter-pass, non-het, non-null VARIANTS SNP calls outside PE/PPE gene spans; missing calls (null/het/filter-fail) at a position are not counted; different alt bases at one position count as equal.",
+      "components": {
+        "threshold_snps": 50,
+        "n_components": 5681,
+        "largest_component": 324,
+        "largest_component_frac": 0.0259,
+        "n_singletons": 4626,
+        "n_straddling_components": 109,
+        "n_isolates_moved": 421,
+        "top_straddling": [
+          {
+            "size": 324,
+            "counts": {
+              "DEV": 99,
+              "VAL_DEV": 225
+            },
+            "assigned": "VAL_DEV"
+          },
+          {
+            "size": 277,
+            "counts": {
+              "DEV": 275,
+              "VAL_DEV": 2
+            },
+            "assigned": "DEV"
+          },
+          {
+            "size": 268,
+            "counts": {
+              "DEV": 264,
+              "VAL_DEV": 4
+            },
+            "assigned": "DEV"
+          },
+          {
+            "size": 223,
+            "counts": {
+              "VAL_DEV": 1,
+              "VAULT_FINAL": 222
+            },
+            "assigned": "VAULT_FINAL"
+          },
+          {
+            "size": 204,
+            "counts": {
+              "DEV": 203,
+              "VAL_DEV": 1
+            },
+            "assigned": "DEV"
+          },
+          {
+            "size": 195,
+            "counts": {
+              "DEV": 2,
+              "VAL_DEV": 1,
+              "VAULT_FINAL": 192
+            },
+            "assigned": "VAULT_FINAL"
+          },
+          {
+            "size": 127,
+            "counts": {
+              "DEV": 83,
+              "VAL_DEV": 44
+            },
+            "assigned": "DEV"
+          },
+          {
+            "size": 126,
+            "counts": {
+              "DEV": 5,
+              "VAL_DEV": 121
+            },
+            "assigned": "VAL_DEV"
+          },
+          {
+            "size": 126,
+            "counts": {
+              "DEV": 122,
+              "VAL_DEV": 4
+            },
+            "assigned": "DEV"
+          },
+          {
+            "size": 121,
+            "counts": {
+              "DEV": 120,
+              "VAL_DEV": 1
+            },
+            "assigned": "DEV"
+          },
+          {
+            "size": 105,
+            "counts": {
+              "DEV": 104,
+              "VAL_DEV": 1
+            },
+            "assigned": "DEV"
+          },
+          {
+            "size": 71,
+            "counts": {
+              "DEV": 35,
+              "VAL_DEV": 7,
+              "VAULT_FINAL": 29
+            },
+            "assigned": "DEV"
+          },
+          {
+            "size": 68,
+            "counts": {
+              "DEV": 1,
+              "VAULT_FINAL": 67
+            },
+            "assigned": "VAULT_FINAL"
+          },
+          {
+            "size": 65,
+            "counts": {
+              "DEV": 61,
+              "VAL_DEV": 4
+            },
+            "assigned": "DEV"
+          },
+          {
+            "size": 60,
+            "counts": {
+              "DEV": 16,
+              "VAL_DEV": 44
+            },
+            "assigned": "VAL_DEV"
+          }
+        ],
+        "n_cross_split_pairs_le_threshold_after": 0
+      },
+      "site_level_fractions": {
+        "DEV": 0.5063,
+        "VAL_DEV": 0.191,
+        "VAULT_FINAL": 0.3027
+      },
+      "realized_fractions": {
+        "DEV": 0.5051,
+        "VAL_DEV": 0.1941,
+        "VAULT_FINAL": 0.3008
+      },
+      "target_fractions": {
+        "DEV": 0.5,
+        "VAL_DEV": 0.2,
+        "VAULT_FINAL": 0.3
+      },
+      "realized_counts": {
+        "DEV": 6311,
+        "VAL_DEV": 2425,
+        "VAULT_FINAL": 3758
+      },
+      "moved_by_from_to": {
+        "DEV->VAL_DEV": 182,
+        "DEV->VAULT_FINAL": 25,
+        "VAL_DEV->DEV": 139,
+        "VAL_DEV->VAULT_FINAL": 13,
+        "VAULT_FINAL->DEV": 53,
+        "VAULT_FINAL->VAL_DEV": 9
+      },
+      "lineage_by_split": {
+        "DEV": {
+          "Lineage 1": 288,
+          "Lineage 2": 2053,
+          "Lineage 3": 519,
+          "Lineage 4": 3300,
+          "Lineage 6": 1,
+          "Lineage Bovis": 1,
+          "Lineage Caprae": 0,
+          "Mixed": 138,
+          "Unknown": 11
+        },
+        "VAL_DEV": {
+          "Lineage 1": 99,
+          "Lineage 2": 572,
+          "Lineage 3": 493,
+          "Lineage 4": 1229,
+          "Lineage 6": 5,
+          "Lineage Bovis": 12,
+          "Lineage Caprae": 1,
+          "Mixed": 13,
+          "Unknown": 1
+        },
+        "VAULT_FINAL": {
+          "Lineage 1": 314,
+          "Lineage 2": 1745,
+          "Lineage 3": 59,
+          "Lineage 4": 1584,
+          "Lineage 6": 0,
+          "Lineage Bovis": 1,
+          "Lineage Caprae": 0,
+          "Mixed": 55,
+          "Unknown": 0
+        }
+      },
+      "assignment_rule": "single linkage over ALL isolate pairs with d<=50; straddling components go wholly to the split holding most of their isolates; ties -> VAULT_FINAL > VAL_DEV > DEV. MIC-blind."
+    },
+    "n_dev": 6311,
+    "n_val_dev": 2425,
+    "n_vault_final": 3758,
+    "k_lro": {
+      "n_snps": 4631,
+      "min_af": 0.01,
+      "amr_buffer_bp": 5000,
+      "excludes": "PE/PPE spans, +-5 kb WHO AMR genes, all neutral-panel SNPs"
+    },
+    "neutral_panels": {
+      "n_syn_sites_dev": 74467,
+      "n_syn_far_100kb_nonPE": 13689,
+      "maf_range_matched_to_resistome": [
+        0.004,
+        0.43907
+      ],
+      "pool_size": 457,
+      "n_disjoint_L64_panels": 7,
+      "required_primary": 100,
+      "required_with_expansion": 200,
+      "genome_frac_excluded_by_100kb_rule": 0.8023,
+      "clade_matching": "NOT implemented (MAF range-matching only)",
+      "maf_floor_note": "0.004 floor inherited from previous implementer (not pre-registered); resistome min MAF = 0.00143. See sensitivity table: P=100 is infeasible under every row.",
+      "sensitivity_descriptive_only": [
+        {
+          "amr_distance_bp": 100000,
+          "maf_floor": 0.00143,
+          "pool": 806,
+          "disjoint_L64_panels": 12
+        },
+        {
+          "amr_distance_bp": 100000,
+          "maf_floor": 0.002,
+          "pool": 684,
+          "disjoint_L64_panels": 10
+        },
+        {
+          "amr_distance_bp": 100000,
+          "maf_floor": 0.004,
+          "pool": 457,
+          "disjoint_L64_panels": 7
+        },
+        {
+          "amr_distance_bp": 100000,
+          "maf_floor": 0.01,
+          "pool": 289,
+          "disjoint_L64_panels": 4
+        },
+        {
+          "amr_distance_bp": 50000,
+          "maf_floor": 0.00143,
+          "pool": 2021,
+          "disjoint_L64_panels": 31
+        },
+        {
+          "amr_distance_bp": 50000,
+          "maf_floor": 0.002,
+          "pool": 1706,
+          "disjoint_L64_panels": 26
+        },
+        {
+          "amr_distance_bp": 50000,
+          "maf_floor": 0.004,
+          "pool": 1163,
+          "disjoint_L64_panels": 18
+        },
+        {
+          "amr_distance_bp": 50000,
+          "maf_floor": 0.01,
+          "pool": 740,
+          "disjoint_L64_panels": 11
+        },
+        {
+          "amr_distance_bp": 0,
+          "maf_floor": 0.00143,
+          "pool": 4296,
+          "disjoint_L64_panels": 67
+        },
+        {
+          "amr_distance_bp": 0,
+          "maf_floor": 0.002,
+          "pool": 3639,
+          "disjoint_L64_panels": 56
+        },
+        {
+          "amr_distance_bp": 0,
+          "maf_floor": 0.004,
+          "pool": 2406,
+          "disjoint_L64_panels": 37
+        },
+        {
+          "amr_distance_bp": 0,
+          "maf_floor": 0.01,
+          "pool": 1528,
+          "disjoint_L64_panels": 23
+        }
+      ]
+    },
+    "resistome_dev_freq": {
+      "Rv0678_ns": 0.02345,
+      "mmpL5_S5_lof": 0.01141,
+      "eis_prom": 0.03217,
+      "eis_lof": 0.00143,
+      "embB_M306": 0.18016,
+      "embA_prom_ubiA": 0.12771,
+      "inhA_prom": 0.10902,
+      "katG_S315T": 0.36555,
+      "katG_any": 0.6411,
+      "rpoB_S450L": 0.26319,
+      "rpoB_any_ns": 0.42212,
+      "rpoC_ns": 0.43907,
+      "gyrA_qrdr": 0.15782,
+      "gyrB_ns": 0.1068
+    },
+    "arms": {
+      "mtb_Rv0678_x_mmpL5_BDQ": {
+        "n_dev": 5137,
+        "currency": "ME",
+        "cells": {
+          "n_00": 4974,
+          "n_01": 40,
+          "n_10": 97,
+          "n_11": 26
+        },
+        "beta1": 1,
+        "eff_clades": 0.483,
+        "kappa_warn": false,
+        "eff_clades_unit_diag_diagnostic": 1.026,
+        "sigma_e": 0.7491,
+        "h2_lro_null": 0.7866,
+        "se_int_gls": 0.4583,
+        "floor_frac": 0.1705,
+        "ceil_frac": 0.0016,
+        "cell_ceil_frac_primary": 0.0,
+        "cell_ceil_frac_max": 0.0103,
+        "cell_floor_frac_nonbase_max": 0.95,
+        "mde_dilutions": 1.9693,
+        "mde_dR2": 0.01028,
+        "mde_ME": 0.002,
+        "mcnemar_k_min": 8,
+        "n_susceptible": 5112,
+        "max_possible_me_drop": 0.00509,
+        "z_alpha_bonf_plus_z_power": 4.297,
+        "n_tests_bonferroni": 91,
+        "verdict": "ABORT",
+        "reasons": [
+          "eff_clades=0.483<3.0",
+          "cell_floor_frac_nonbase_max=0.950>=0.90",
+          "MDE_80%_dilutions=1.969>1.5"
+        ]
+      },
+      "mtb_Rv0678_x_mmpL5_CFZ": {
+        "n_dev": 5096,
+        "currency": "ME",
+        "cells": {
+          "n_00": 4939,
+          "n_01": 42,
+          "n_10": 90,
+          "n_11": 25
+        },
+        "beta1": 1,
+        "eff_clades": 0.488,
+        "kappa_warn": false,
+        "eff_clades_unit_diag_diagnostic": 1.027,
+        "sigma_e": 0.4846,
+        "h2_lro_null": 0.8239,
+        "se_int_gls": 0.3764,
+        "floor_frac": 0.6175,
+        "ceil_frac": 0.0006,
+        "cell_ceil_frac_primary": 0.0,
+        "cell_ceil_frac_max": 0.0006,
+        "cell_floor_frac_nonbase_max": 1.0,
+        "mde_dilutions": 1.6174,
+        "mde_dR2": 0.01204,
+        "mde_ME": 0.00202,
+        "mcnemar_k_min": 8,
+        "n_susceptible": 5061,
+        "max_possible_me_drop": 0.00494,
+        "z_alpha_bonf_plus_z_power": 4.297,
+        "n_tests_bonferroni": 91,
+        "verdict": "ABORT",
+        "reasons": [
+          "eff_clades=0.488<3.0",
+          "cell_floor_frac_nonbase_max=1.000>=0.90",
+          "MDE_80%_dilutions=1.617>1.5"
+        ]
+      },
+      "mtb_eis_prom_x_eis_lof_KAN": {
+        "n_dev": 5686,
+        "currency": "ME",
+        "cells": {
+          "n_00": 5501,
+          "n_01": 6,
+          "n_10": 177,
+          "n_11": 2
+        },
+        "beta1": 1,
+        "eff_clades": 3.245,
+        "kappa_warn": false,
+        "eff_clades_unit_diag_diagnostic": 1.268,
+        "sigma_e": 1.1663,
+        "h2_lro_null": 0.6014,
+        "se_int_gls": 2.4054,
+        "floor_frac": 0.3579,
+        "ceil_frac": 0.0598,
+        "cell_ceil_frac_primary": 0.0,
+        "cell_ceil_frac_max": 0.0734,
+        "cell_floor_frac_nonbase_max": 1.0,
+        "mde_dilutions": 10.3362,
+        "mde_dR2": 0.02684,
+        "mde_ME": 0.00194,
+        "mcnemar_k_min": 8,
+        "n_susceptible": 5270,
+        "max_possible_me_drop": 0.00038,
+        "z_alpha_bonf_plus_z_power": 4.297,
+        "n_tests_bonferroni": 91,
+        "verdict": "ABORT",
+        "reasons": [
+          "n_11=2<10",
+          "cell_floor_frac_nonbase_max=1.000>=0.90",
+          "MDE_80%_dilutions=10.336>1.5"
+        ]
+      },
+      "mtb_embB_x_embA_ubiA_EMB": {
+        "n_dev": 4740,
+        "currency": "dR2",
+        "cells": {
+          "n_00": 3368,
+          "n_01": 436,
+          "n_10": 736,
+          "n_11": 200
+        },
+        "beta1": 1,
+        "eff_clades": 111.306,
+        "kappa_warn": false,
+        "eff_clades_unit_diag_diagnostic": 85.266,
+        "sigma_e": 0.8912,
+        "h2_lro_null": 0.7542,
+        "se_int_gls": 0.1148,
+        "floor_frac": 0.003,
+        "ceil_frac": 0.0812,
+        "cell_ceil_frac_primary": 0.565,
+        "cell_ceil_frac_max": 0.565,
+        "cell_floor_frac_nonbase_max": 0.0069,
+        "mde_dilutions": 0.4935,
+        "mde_dR2": 0.00308,
+        "mde_ME": 0.0033,
+        "mcnemar_k_min": 8,
+        "n_susceptible": 3096,
+        "max_possible_me_drop": 0.00355,
+        "z_alpha_bonf_plus_z_power": 4.297,
+        "n_tests_bonferroni": 91,
+        "verdict": "CONTINUE",
+        "reasons": []
+      },
+      "mtb_inhA_x_katG_INH": {
+        "n_dev": 5710,
+        "currency": "dR2",
+        "cells": {
+          "n_00": 1850,
+          "n_01": 3237,
+          "n_10": 194,
+          "n_11": 429
+        },
+        "beta1": 1,
+        "eff_clades": 31.061,
+        "kappa_warn": false,
+        "eff_clades_unit_diag_diagnostic": 21.538,
+        "sigma_e": 2.0917,
+        "h2_lro_null": 0.7596,
+        "se_int_gls": 0.2706,
+        "floor_frac": 0.227,
+        "ceil_frac": 0.1622,
+        "cell_ceil_frac_primary": 0.697,
+        "cell_ceil_frac_max": 0.697,
+        "cell_floor_frac_nonbase_max": 0.1755,
+        "mde_dilutions": 1.1628,
+        "mde_dR2": 0.00364,
+        "mde_ME": 0.00331,
+        "mcnemar_k_min": 8,
+        "n_susceptible": 3090,
+        "max_possible_me_drop": 0.00453,
+        "z_alpha_bonf_plus_z_power": 4.297,
+        "n_tests_bonferroni": 91,
+        "verdict": "CONTINUE",
+        "reasons": []
+      },
+      "mtb_rpoB_x_rpoC_RIF_negctrl": {
+        "n_dev": 5430,
+        "currency": "dR2",
+        "cells": {
+          "n_00": 2655,
+          "n_01": 1241,
+          "n_10": 337,
+          "n_11": 1197
+        },
+        "beta1": 1,
+        "eff_clades": 51.746,
+        "kappa_warn": false,
+        "eff_clades_unit_diag_diagnostic": 35.955,
+        "sigma_e": 2.4474,
+        "h2_lro_null": 0.8768,
+        "se_int_gls": 0.3288,
+        "floor_frac": 0.3127,
+        "ceil_frac": 0.3705,
+        "cell_ceil_frac_primary": 0.9507,
+        "cell_ceil_frac_max": 0.9507,
+        "cell_floor_frac_nonbase_max": 0.4287,
+        "mde_dilutions": 1.4127,
+        "mde_dR2": 0.00792,
+        "mde_ME": 0.00307,
+        "mcnemar_k_min": 8,
+        "n_susceptible": 3333,
+        "max_possible_me_drop": 0.0117,
+        "z_alpha_bonf_plus_z_power": 4.297,
+        "n_tests_bonferroni": 91,
+        "verdict": "ABORT",
+        "reasons": [
+          "cell_ceil_frac(c_primary)=0.951>=0.80"
+        ]
+      },
+      "mtb_gyrA_x_gyrB_LEV": {
+        "n_dev": 4942,
+        "currency": "dR2",
+        "cells": {
+          "n_00": 3739,
+          "n_01": 466,
+          "n_10": 685,
+          "n_11": 52
+        },
+        "beta1": 1,
+        "eff_clades": 29.934,
+        "kappa_warn": false,
+        "eff_clades_unit_diag_diagnostic": 26.584,
+        "sigma_e": 0.9502,
+        "h2_lro_null": 0.1318,
+        "se_int_gls": 0.161,
+        "floor_frac": 0.0237,
+        "ceil_frac": 0.0364,
+        "cell_ceil_frac_primary": 0.4231,
+        "cell_ceil_frac_max": 0.4231,
+        "cell_floor_frac_nonbase_max": 0.0215,
+        "mde_dilutions": 0.6917,
+        "mde_dR2": 0.00186,
+        "mde_ME": 0.00248,
+        "mcnemar_k_min": 8,
+        "n_susceptible": 4126,
+        "max_possible_me_drop": 0.00048,
+        "z_alpha_bonf_plus_z_power": 4.297,
+        "n_tests_bonferroni": 91,
+        "verdict": "CONTINUE",
+        "reasons": []
+      }
+    },
+    "manifests": {
+      "DEV": {
+        "path": "splits/mtb_dev_manifest.tsv",
+        "sha256": "f5664e0c5dbd2016203e38e2e380058343fcd1e9a31cf60e5605bbf1dd1db208"
+      },
+      "VAL_DEV": {
+        "path": "splits/mtb_val_dev_manifest.tsv",
+        "sha256": "f02b899a07723e4c4e24f33a27db1d87437b4e56032da0beb9bee8a079d09946"
+      },
+      "VAULT_FINAL": {
+        "path": "splits/mtb_vault_final_manifest.tsv",
+        "sha256": "6bdd0f949633ce5519c202ae89dd63874eb4e8294a8f4f0c7289c77247872f8c"
+      }
+    }
+  },
+  "ngon_gisp": {
+    "n_dev": 882,
+    "n_val_dev": 218,
+    "n_vault_final": 2837,
+    "dev_frac_of_gisp": 0.8018,
+    "val_dev_frac_of_gisp": 0.1982,
+    "target_dev_val_frac": [
+      0.7,
+      0.3
+    ],
+    "split_ratio_note": "BAPS sets fixed by the previous implementer; realized ratio reported, NOT re-tuned.",
+    "snp_buffer_20_verified": false,
+    "snp_buffer_note": "Pairwise core-SNP distances for GISP are not available locally (only 19 query strains in ngon_mtrd/distances); the >=20-SNP DEV/VAL_DEV buffer and the >=20-SNP vault dedup are UNVERIFIED.",
+    "dev_baps": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13
+    ],
+    "val_dev_baps": [
+      7,
+      8,
+      11
+    ],
+    "wadsworth_raw_verification": {
+      "n_gisp_matched": 1100,
+      "mtrp_vs_mtrD_seq_ge10aa": {
+        "n_00": 1070,
+        "n_01": 1,
+        "n_10": 29,
+        "n_11": 0
+      },
+      "mtrp_vs_mtrD_baps_non11": {
+        "n_00": 856,
+        "n_01": 215,
+        "n_10": 0,
+        "n_11": 29
+      },
+      "n_mosaic_mtrp": 29,
+      "n_mosaic_mtrD_seq_ge10aa": 1,
+      "n_mosaic_mtrD_baps_non11": 244,
+      "n_with_mtrD_sequence": 986,
+      "n_mosaic_mtrp_with_mtrD_sequence": 1,
+      "note": "sequence-based mtrD call is unusable (most mosaic-mtrp isolates lack an mtrD sequence and were silently coded WT); the Gate-2 arm uses Mosaic_Mtr_BAPS != 11.",
+      "wadsworth_2018_claimed": {
+        "n_10": 0,
+        "n_mosaic_mtrD": 109,
+        "n_mtrp_and_mtrD": 29
+      }
+    },
+    "arms": {
+      "ngon_porB_x_mtrR_CRO": {
+        "n_dev": 882,
+        "currency": "dR2",
+        "cells": {
+          "n_00": 47,
+          "n_01": 127,
+          "n_10": 30,
+          "n_11": 678
+        },
+        "beta1": 1,
+        "eff_clades": 26.214,
+        "kappa_warn": false,
+        "eff_clades_unit_diag_diagnostic": 3.811,
+        "sigma_e": 0.5203,
+        "h2_lro_null": 0.9866,
+        "se_int_gls": 0.3499,
+        "floor_frac": 0.0,
+        "ceil_frac": 0.0,
+        "cell_ceil_frac_primary": 0.0,
+        "cell_ceil_frac_max": 0.0,
+        "cell_floor_frac_nonbase_max": 0.0,
+        "mde_dilutions": 1.4354,
+        "mde_dR2": 0.01986,
+        "mde_ME": 1.0,
+        "mcnemar_k_min": 8,
+        "n_susceptible": 0,
+        "max_possible_me_drop": 0.0,
+        "z_alpha_bonf_plus_z_power": 4.1024,
+        "n_tests_bonferroni": 45,
+        "verdict": "ABORT",
+        "reasons": [
+          "MDE_80%_dR2=0.0199>0.015"
+        ]
+      },
+      "ngon_porB_x_mtrR_CFX": {
+        "n_dev": 825,
+        "currency": "dR2",
+        "cells": {
+          "n_00": 44,
+          "n_01": 124,
+          "n_10": 29,
+          "n_11": 628
+        },
+        "beta1": 1,
+        "eff_clades": 25.876,
+        "kappa_warn": false,
+        "eff_clades_unit_diag_diagnostic": 3.8,
+        "sigma_e": 0.3282,
+        "h2_lro_null": 0.9971,
+        "se_int_gls": 0.3958,
+        "floor_frac": 0.0,
+        "ceil_frac": 0.0,
+        "cell_ceil_frac_primary": 0.0,
+        "cell_ceil_frac_max": 0.0,
+        "cell_floor_frac_nonbase_max": 0.0,
+        "mde_dilutions": 1.6238,
+        "mde_dR2": 0.01537,
+        "mde_ME": 1.0,
+        "mcnemar_k_min": 8,
+        "n_susceptible": 0,
+        "max_possible_me_drop": 0.0,
+        "z_alpha_bonf_plus_z_power": 4.1024,
+        "n_tests_bonferroni": 45,
+        "verdict": "ABORT",
+        "reasons": [
+          "MDE_80%_dilutions=1.624>1.5",
+          "MDE_80%_dR2=0.0154>0.015"
+        ]
+      },
+      "ngon_penA_x_mtrR_CRO": {
+        "n_dev": 882,
+        "currency": "dR2",
+        "cells": {
+          "n_00": 68,
+          "n_01": 512,
+          "n_10": 9,
+          "n_11": 293
+        },
+        "beta1": 1,
+        "eff_clades": 2.049,
+        "kappa_warn": false,
+        "eff_clades_unit_diag_diagnostic": 1.508,
+        "sigma_e": 0.5747,
+        "h2_lro_null": 0.9674,
+        "se_int_gls": 0.3858,
+        "floor_frac": 0.0,
+        "ceil_frac": 0.0,
+        "cell_ceil_frac_primary": 0.0,
+        "cell_ceil_frac_max": 0.0,
+        "cell_floor_frac_nonbase_max": 0.0,
+        "mde_dilutions": 1.5829,
+        "mde_dR2": 0.01177,
+        "mde_ME": 1.0,
+        "mcnemar_k_min": 8,
+        "n_susceptible": 0,
+        "max_possible_me_drop": 0.0,
+        "z_alpha_bonf_plus_z_power": 4.1024,
+        "n_tests_bonferroni": 45,
+        "verdict": "ABORT",
+        "reasons": [
+          "eff_clades=2.049<3.0",
+          "MDE_80%_dilutions=1.583>1.5"
+        ]
+      },
+      "ngon_pbp2_542_551_x_porB_CRO": {
+        "n_dev": 882,
+        "currency": "dR2",
+        "cells": {
+          "n_00": 121,
+          "n_01": 394,
+          "n_10": 53,
+          "n_11": 314
+        },
+        "beta1": 1,
+        "eff_clades": 2.244,
+        "kappa_warn": false,
+        "eff_clades_unit_diag_diagnostic": 2.395,
+        "sigma_e": 0.5192,
+        "h2_lro_null": 0.9868,
+        "se_int_gls": 0.2222,
+        "floor_frac": 0.0,
+        "ceil_frac": 0.0,
+        "cell_ceil_frac_primary": 0.0,
+        "cell_ceil_frac_max": 0.0,
+        "cell_floor_frac_nonbase_max": 0.0,
+        "mde_dilutions": 0.9116,
+        "mde_dR2": 0.01559,
+        "mde_ME": 1.0,
+        "mcnemar_k_min": 8,
+        "n_susceptible": 0,
+        "max_possible_me_drop": 0.0,
+        "z_alpha_bonf_plus_z_power": 4.1024,
+        "n_tests_bonferroni": 45,
+        "verdict": "ABORT",
+        "reasons": [
+          "eff_clades=2.244<3.0",
+          "MDE_80%_dR2=0.0156>0.015"
+        ]
+      },
+      "ngon_gyrA_x_parC_CIP": {
+        "n_dev": 882,
+        "currency": "dR2",
+        "cells": {
+          "n_00": 303,
+          "n_01": 0,
+          "n_10": 29,
+          "n_11": 550
+        },
+        "beta1": 0,
+        "eff_clades": 1.719,
+        "cell_ceil_frac_primary": 0.0,
+        "cell_ceil_frac_max": 0.0,
+        "cell_floor_frac_nonbase_max": 0.0,
+        "verdict": "ABORT",
+        "reasons": [
+          "beta1==0 (empty cell; MDE undefined)"
+        ]
+      },
+      "ngon_mtrp_x_mtrD_AZI_gate2_empty": {
+        "n_dev": 882,
+        "currency": "dR2",
+        "cells": {
+          "n_00": 799,
+          "n_01": 73,
+          "n_10": 0,
+          "n_11": 10
+        },
+        "beta1": 0,
+        "eff_clades": 9.684,
+        "cell_ceil_frac_primary": 0.0,
+        "cell_ceil_frac_max": 0.0,
+        "cell_floor_frac_nonbase_max": 0.0,
+        "verdict": "UNIDENTIFIABLE_EMPTY_CELL",
+        "reasons": [
+          "beta1==0 (empty cell; MDE undefined)"
+        ]
+      }
+    },
+    "manifests": {
+      "DEV": {
+        "path": "splits/ngon_dev_manifest.tsv",
+        "sha256": "34709eb00360432f6b197327d82cf74f80fca17764e57f7791b9e68d26118b77"
+      },
+      "VAL_DEV": {
+        "path": "splits/ngon_val_dev_manifest.tsv",
+        "sha256": "8d544f946ada822ec229877972018cef9925832eadaab1895bb78713d482837a"
+      },
+      "VAULT_FINAL": {
+        "path": "splits/ngon_vault_final_manifest.tsv",
+        "sha256": "da13262c077fddb91f86431d13735820fcda02de0f6c079ecf45ff86b425e692"
+      }
+    }
+  },
+  "spn_conditional": {
+    "status": "DROPPED_AT_CP0",
+    "reason": "No packaged <15 GB direct-download core-SNP + quantitative beta-lactam MIC bundle (GPS_metadata probe failed; see results/cp0_dataset_verification.json)."
+  }
+}

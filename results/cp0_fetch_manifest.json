@@ -1,0 +1,414 @@
+{
+  "generated_utc": "2026-12-02T17:03:29Z",
+  "stage": "full",
+  "vault_files_downloaded": 0,
+  "total_mb": 4573.91,
+  "files": [
+    {
+      "path": "data/cryptic/GENOMES.csv.gz",
+      "url": "https://zenodo.org/api/records/15679731/files/GENOMES.csv.gz/content",
+      "status": "cached",
+      "size_bytes": 5227358,
+      "md5": "71d6bd1aa8bd05882cb8d3fe60534ef0",
+      "md5_ok": true
+    },
+    {
+      "path": "data/cryptic/UKMYC_PHENOTYPES.csv.gz",
+      "url": "https://zenodo.org/api/records/15679731/files/UKMYC_PHENOTYPES.csv.gz/content",
+      "status": "cached",
+      "size_bytes": 4029658,
+      "md5": "abce384a79dde87780c0032065aae8c3",
+      "md5_ok": true
+    },
+    {
+      "path": "data/cryptic/DST_MEASUREMENTS.csv.gz",
+      "url": "https://zenodo.org/api/records/15679731/files/DST_MEASUREMENTS.csv.gz/content",
+      "status": "cached",
+      "size_bytes": 4409073,
+      "md5": "376859bbbad25acc43c08bfc71515aff",
+      "md5_ok": true
+    },
+    {
+      "path": "data/cryptic/PREDICTIONS.csv.gz",
+      "url": "https://zenodo.org/api/records/15679731/files/PREDICTIONS.csv.gz/content",
+      "status": "cached",
+      "size_bytes": 30652918,
+      "md5": "117970815fdd9646b391d2b00eda30bc",
+      "md5_ok": true
+    },
+    {
+      "path": "data/cryptic/COUNTRIES_LOOKUP.csv.gz",
+      "url": "https://zenodo.org/api/records/15679731/files/COUNTRIES_LOOKUP.csv.gz/content",
+      "status": "cached",
+      "size_bytes": 4572,
+      "md5": "a6c0d7bea0a54cbb3c292dac9ecff94a",
+      "md5_ok": true
+    },
+    {
+      "path": "data/cryptic/SITES.csv.gz",
+      "url": "https://zenodo.org/api/records/15679731/files/SITES.csv.gz/content",
+      "status": "cached",
+      "size_bytes": 1325,
+      "md5": "bdcdf5c1d98ca1e821ba5aa8631ebe4d",
+      "md5_ok": true
+    },
+    {
+      "path": "data/cryptic/DRUG_CODES.csv.gz",
+      "url": "https://zenodo.org/api/records/15679731/files/DRUG_CODES.csv.gz/content",
+      "status": "cached",
+      "size_bytes": 385,
+      "md5": "c1a863f518c41a6ec04e652d3fccc6d5",
+      "md5_ok": true
+    },
+    {
+      "path": "data/cryptic/UKMYC_PLATES.csv.gz",
+      "url": "https://zenodo.org/api/records/15679731/files/UKMYC_PLATES.csv.gz/content",
+      "status": "cached",
+      "size_bytes": 1124852,
+      "md5": "aeb429a20759b1adba74c5ba39e846af",
+      "md5_ok": true
+    },
+    {
+      "path": "data/cryptic/PLATE_LAYOUT.csv.gz",
+      "url": "https://zenodo.org/api/records/15679731/files/PLATE_LAYOUT.csv.gz/content",
+      "status": "cached",
+      "size_bytes": 1241,
+      "md5": "e6ff5063111eba4896b6ac3aa45e42bb",
+      "md5_ok": true
+    },
+    {
+      "path": "data/cryptic/VARIANTS_SAMPLE.csv.gz",
+      "url": "https://zenodo.org/api/records/15679731/files/VARIANTS_SAMPLE.csv.gz/content",
+      "status": "cached",
+      "size_bytes": 20933481,
+      "md5": "9e8b67cc7b42e40bd96cbd9b07c1515a",
+      "md5_ok": true
+    },
+    {
+      "path": "data/cryptic/MUTATIONS_SAMPLE.csv.gz",
+      "url": "https://zenodo.org/api/records/15679731/files/MUTATIONS_SAMPLE.csv.gz/content",
+      "status": "cached",
+      "size_bytes": 10328382,
+      "md5": "eecd4504b94587dc06be52f8abb65e46",
+      "md5_ok": true
+    },
+    {
+      "path": "data/cryptic/DATA_SCHEMA.pdf",
+      "url": "https://zenodo.org/api/records/15679731/files/DATA_SCHEMA.pdf/content",
+      "status": "cached",
+      "size_bytes": 96938,
+      "md5": "e978ba40e6af68d6e6b3c00381f7bce7",
+      "md5_ok": true
+    },
+    {
+      "path": "data/cryptic/EFFECTS.csv.gz",
+      "url": "https://zenodo.org/api/records/15679731/files/EFFECTS.csv.gz/content",
+      "status": "downloaded",
+      "size_bytes": 191897675,
+      "md5": "03a03698c1acc20dcb768282a8ca9282",
+      "md5_ok": true,
+      "elapsed_s": 22.37,
+      "mb_per_s": 8.181
+    },
+    {
+      "path": "data/cryptic/MUTATIONS.csv.gz",
+      "url": "https://zenodo.org/api/records/15679731/files/MUTATIONS.csv.gz/content",
+      "status": "downloaded",
+      "size_bytes": 1486015433,
+      "md5": "c22908f449130ddfc37413ebdda22fe9",
+      "md5_ok": true,
+      "elapsed_s": 194.01,
+      "mb_per_s": 7.305
+    },
+    {
+      "path": "data/cryptic/VARIANTS.csv.gz",
+      "url": "https://zenodo.org/api/records/15679731/files/VARIANTS.csv.gz/content",
+      "status": "downloaded",
+      "size_bytes": 3033718016,
+      "md5": "577b26418ea7fa0e633c1095aeed2124",
+      "md5_ok": true,
+      "elapsed_s": 356.41,
+      "mb_per_s": 8.118
+    },
+    {
+      "path": "data/ngon_gisp/gcgs.tree.nw",
+      "url": "https://zenodo.org/api/records/2618836/files/gcgs.tree.nw/content",
+      "status": "cached",
+      "size_bytes": 31177,
+      "md5": "2d8c2023213151a88abb3b9f5f0a97ed",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_gisp/rase/resistance/.gitignore",
+      "url": "https://raw.githubusercontent.com/c2-d2/rase-db-ngonorrhoeae-gisp/master/resistance/.gitignore",
+      "status": "cached",
+      "size_bytes": 3,
+      "md5": "324ee1da0595d24267bd5f76f1a477cc",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_gisp/rase/resistance/Makefile",
+      "url": "https://raw.githubusercontent.com/c2-d2/rase-db-ngonorrhoeae-gisp/master/resistance/Makefile",
+      "status": "cached",
+      "size_bytes": 1834,
+      "md5": "e15acce2574d0f9fb31c0e0a15813fcd",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_gisp/rase/resistance/res_cat.tsv",
+      "url": "https://raw.githubusercontent.com/c2-d2/rase-db-ngonorrhoeae-gisp/master/resistance/res_cat.tsv",
+      "status": "cached",
+      "size_bytes": 96123,
+      "md5": "057b91e78a14fb4169003296eb299b8d",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_gisp/rase/tree/.gitignore",
+      "url": "https://raw.githubusercontent.com/c2-d2/rase-db-ngonorrhoeae-gisp/master/tree/.gitignore",
+      "status": "cached",
+      "size_bytes": 4,
+      "md5": "798cfdd6e7a6c711cc9febbc0d6c9383",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_gisp/rase/tree/Makefile",
+      "url": "https://raw.githubusercontent.com/c2-d2/rase-db-ngonorrhoeae-gisp/master/tree/Makefile",
+      "status": "cached",
+      "size_bytes": 489,
+      "md5": "ff91373e474d0d10245219e3a96e63b4",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_gisp/rase/tree/tree.newick",
+      "url": "https://raw.githubusercontent.com/c2-d2/rase-db-ngonorrhoeae-gisp/master/tree/tree.newick",
+      "status": "cached",
+      "size_bytes": 37890,
+      "md5": "6394224c186168486e0504f814f0d4e7",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_gisp/rase/published/.gitignore",
+      "url": "https://raw.githubusercontent.com/c2-d2/rase-db-ngonorrhoeae-gisp/master/published/.gitignore",
+      "status": "cached",
+      "size_bytes": 5,
+      "md5": "4336e10b597c9ed13b88099b2d341118",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_gisp/rase/published/01.correct-azm.R",
+      "url": "https://raw.githubusercontent.com/c2-d2/rase-db-ngonorrhoeae-gisp/master/published/01.correct-azm.R",
+      "status": "cached",
+      "size_bytes": 254,
+      "md5": "0d8ba0c1bc16563e110ca767b3a5f5b7",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_gisp/rase/published/02.merge_and_clean.R",
+      "url": "https://raw.githubusercontent.com/c2-d2/rase-db-ngonorrhoeae-gisp/master/published/02.merge_and_clean.R",
+      "status": "cached",
+      "size_bytes": 410,
+      "md5": "77817fead672f583c6c161586d0fa803",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_gisp/rase/published/Makefile",
+      "url": "https://raw.githubusercontent.com/c2-d2/rase-db-ngonorrhoeae-gisp/master/published/Makefile",
+      "status": "cached",
+      "size_bytes": 258,
+      "md5": "0bcda2bbda48880ae7db297c2b7e6600",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_gisp/rase/published/gcgs.tree.nw",
+      "url": "https://raw.githubusercontent.com/c2-d2/rase-db-ngonorrhoeae-gisp/master/published/gcgs.tree.nw",
+      "status": "cached",
+      "size_bytes": 31177,
+      "md5": "2d8c2023213151a88abb3b9f5f0a97ed",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_gisp/rase/published/isolates.tsv",
+      "url": "https://raw.githubusercontent.com/c2-d2/rase-db-ngonorrhoeae-gisp/master/published/isolates.tsv",
+      "status": "cached",
+      "size_bytes": 72262,
+      "md5": "32d482e35ad1d5c01e3f7f13f14ba731",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_gisp/rase/published/mlst.tsv",
+      "url": "https://raw.githubusercontent.com/c2-d2/rase-db-ngonorrhoeae-gisp/master/published/mlst.tsv",
+      "status": "cached",
+      "size_bytes": 15499,
+      "md5": "763f5b83f8fff66573e42ec75dfc9ba3",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_gisp/rase/published/plasmids.txt",
+      "url": "https://raw.githubusercontent.com/c2-d2/rase-db-ngonorrhoeae-gisp/master/published/plasmids.txt",
+      "status": "cached",
+      "size_bytes": 21869,
+      "md5": "f145c8a5ed94c3b29c4091b0eb67ebe0",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_gisp/rase/published/table_s1.corrected_azm.tsv",
+      "url": "https://raw.githubusercontent.com/c2-d2/rase-db-ngonorrhoeae-gisp/master/published/table_s1.corrected_azm.tsv",
+      "status": "cached",
+      "size_bytes": 65703,
+      "md5": "68d4582175ac6bea7f5b23d3e0e6b078",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_gisp/rase/published/table_s1.tsv",
+      "url": "https://raw.githubusercontent.com/c2-d2/rase-db-ngonorrhoeae-gisp/master/published/table_s1.tsv",
+      "status": "cached",
+      "size_bytes": 65858,
+      "md5": "3bdad618753019389c694b0fa613b5c4",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_gisp/rase/isolates/.gitignore",
+      "url": "https://raw.githubusercontent.com/c2-d2/rase-db-ngonorrhoeae-gisp/master/isolates/.gitignore",
+      "status": "cached",
+      "size_bytes": 5,
+      "md5": "d085d5b011fb241c162db1e8e473c09e",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_gisp/rase/isolates/Makefile",
+      "url": "https://raw.githubusercontent.com/c2-d2/rase-db-ngonorrhoeae-gisp/master/isolates/Makefile",
+      "status": "cached",
+      "size_bytes": 185,
+      "md5": "dcf4253973d50e694a95069ceb41812d",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_gisp/rase/isolates/remove_plasmids.sh",
+      "url": "https://raw.githubusercontent.com/c2-d2/rase-db-ngonorrhoeae-gisp/master/isolates/remove_plasmids.sh",
+      "status": "cached",
+      "size_bytes": 443,
+      "md5": "3da621904f0fb897217bbcaf16b9effa",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_mtrd/metadata/2020-04-27_Supplementary-Table-6_Global-Strain-Collection.csv",
+      "url": "https://raw.githubusercontent.com/gradlab/mtrD-resistance/master/metadata/2020-04-27_Supplementary-Table-6_Global-Strain-Collection.csv",
+      "status": "cached",
+      "size_bytes": 544404,
+      "md5": "b4529d0b7c3d007052d697b9ca1caa03",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_mtrd/metadata/combined-covariates.csv",
+      "url": "https://raw.githubusercontent.com/gradlab/mtrD-resistance/master/metadata/combined-covariates.csv",
+      "status": "cached",
+      "size_bytes": 438275,
+      "md5": "31409c506e6e52c2df7e12a6001acadc",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_mtrd/metadata/strain-table-filtered.csv",
+      "url": "https://raw.githubusercontent.com/gradlab/mtrD-resistance/master/metadata/strain-table-filtered.csv",
+      "status": "cached",
+      "size_bytes": 725551,
+      "md5": "6c662024de7a2d193fb1994cc9c1280f",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_mtrd/mtrD/2020-06-01_violin-plot.png",
+      "url": "https://raw.githubusercontent.com/gradlab/mtrD-resistance/master/mtrD/2020-06-01_violin-plot.png",
+      "status": "cached",
+      "size_bytes": 385028,
+      "md5": "d08b889ce5016f76af39e1d8d30b2fbc",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_mtrd/mtrD/2020-06-02_table1.tsv",
+      "url": "https://raw.githubusercontent.com/gradlab/mtrD-resistance/master/mtrD/2020-06-02_table1.tsv",
+      "status": "cached",
+      "size_bytes": 1186,
+      "md5": "88e8156a5bfde523ef6c33b21601ad90",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_mtrd/mtrD/itol-mtrD-binary-base.txt",
+      "url": "https://raw.githubusercontent.com/gradlab/mtrD-resistance/master/mtrD/itol-mtrD-binary-base.txt",
+      "status": "cached",
+      "size_bytes": 315,
+      "md5": "51ffc786bb92de609e0e2698d680e855",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_mtrd/mtrD/itol-mtrD-binary-clusters.txt",
+      "url": "https://raw.githubusercontent.com/gradlab/mtrD-resistance/master/mtrD/itol-mtrD-binary-clusters.txt",
+      "status": "cached",
+      "size_bytes": 368,
+      "md5": "7f24134f42fe8ae390d4cb813aff3298",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_mtrd/mtrD/itol-mtrD-binary-singletons.txt",
+      "url": "https://raw.githubusercontent.com/gradlab/mtrD-resistance/master/mtrD/itol-mtrD-binary-singletons.txt",
+      "status": "cached",
+      "size_bytes": 487,
+      "md5": "e57aa33d5bfb479c006155a2d7f993dd",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_mtrd/mtrD/mtrD-global-aligned.faa",
+      "url": "https://raw.githubusercontent.com/gradlab/mtrD-resistance/master/mtrD/mtrD-global-aligned.faa",
+      "status": "cached",
+      "size_bytes": 4614999,
+      "md5": "f403c227a0f1dc8c2632b6d4becd0636",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_mtrd/distances/mtrD_strains.txt",
+      "url": "https://raw.githubusercontent.com/gradlab/mtrD-resistance/master/distances/mtrD_strains.txt",
+      "status": "cached",
+      "size_bytes": 366,
+      "md5": "dc18e6bb54e8e35ba5285493b20e6ef9",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_mtrd/distances/nonrecombinant_snp_distances.tsv",
+      "url": "https://raw.githubusercontent.com/gradlab/mtrD-resistance/master/distances/nonrecombinant_snp_distances.tsv",
+      "status": "cached",
+      "size_bytes": 495558,
+      "md5": "7e98fb7673cbb5f09f12e17a98c4571d",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_mtrd/distances/nonrecombinant_snp_distances_groupedMutants.tsv",
+      "url": "https://raw.githubusercontent.com/gradlab/mtrD-resistance/master/distances/nonrecombinant_snp_distances_groupedMutants.tsv",
+      "status": "cached",
+      "size_bytes": 514,
+      "md5": "44a4df1962599c63b1b47a388b260287",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_mtrd/distances/paired_by_distance_azm.txt",
+      "url": "https://raw.githubusercontent.com/gradlab/mtrD-resistance/master/distances/paired_by_distance_azm.txt",
+      "status": "cached",
+      "size_bytes": 849,
+      "md5": "385744a9afd95966186216566136e638",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_mtrd/distances/paired_by_distance_cip.txt",
+      "url": "https://raw.githubusercontent.com/gradlab/mtrD-resistance/master/distances/paired_by_distance_cip.txt",
+      "status": "cached",
+      "size_bytes": 803,
+      "md5": "dfd2b679b207d8a18099cb134a99b6c5",
+      "md5_ok": true
+    },
+    {
+      "path": "data/ngon_mtrd/distances/paired_by_distance_cro.txt",
+      "url": "https://raw.githubusercontent.com/gradlab/mtrD-resistance/master/distances/paired_by_distance_cro.txt",
+      "status": "cached",
+      "size_bytes": 906,
+      "md5": "3a3fca13950d6d7714c80e2b858d052a",
+      "md5_ok": true
+    }
+  ]
+}

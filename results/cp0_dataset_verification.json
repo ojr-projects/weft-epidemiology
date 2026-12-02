@@ -1,0 +1,800 @@
+{
+  "generated_utc": "2026-12-02T16:49:16Z",
+  "local_scratch_cap_gb": 15.0,
+  "cryptic_mtb": {
+    "ebi_root": {
+      "ok": false,
+      "url": "https://ftp.ebi.ac.uk/pub/databases/cryptic/release_june2022/",
+      "error": "<urlopen error _ssl.c:1000: The handshake operation timed out>"
+    },
+    "ebi_reuse_dir": {
+      "ok": false,
+      "url": "https://ftp.ebi.ac.uk/pub/databases/cryptic/release_june2022/reuse/",
+      "error": "<urlopen error _ssl.c:1000: The handshake operation timed out>"
+    },
+    "ebi_gwas2022_dir": {
+      "ok": false,
+      "url": "https://ftp.ebi.ac.uk/pub/databases/cryptic/release_june2022/pubs/gwas2022/",
+      "error": "<urlopen error [Errno 61] Connection refused>"
+    },
+    "reuse_table_probe": {
+      "ok": false,
+      "error": "<urlopen error [Errno 61] Connection refused>"
+    },
+    "zenodo_15679731": {
+      "record_id": "15679731",
+      "label": "CRyPTIC M. tb Zenodo archive",
+      "ok": true,
+      "title": "The CRyPTIC Consortium Dataset",
+      "doi": "10.5281/zenodo.15679731",
+      "license": "cc-by-4.0",
+      "publication_date": "2021-01-25",
+      "n_files": 19,
+      "total_bytes": 4811592154,
+      "total_mb": 4588.692,
+      "files": [
+        {
+          "key": "UKMYC_PLATES.csv.gz",
+          "size_bytes": 1124852,
+          "size_mb": 1.073,
+          "checksum": "md5:aeb429a20759b1adba74c5ba39e846af",
+          "download_url": "https://zenodo.org/api/records/15679731/files/UKMYC_PLATES.csv.gz/content"
+        },
+        {
+          "key": "GENOMES.csv.gz",
+          "size_bytes": 5227358,
+          "size_mb": 4.985,
+          "checksum": "md5:71d6bd1aa8bd05882cb8d3fe60534ef0",
+          "download_url": "https://zenodo.org/api/records/15679731/files/GENOMES.csv.gz/content",
+          "probe": {
+            "ok": true,
+            "vault_sealed": false,
+            "status": 206,
+            "final_url": "https://zenodo.org/api/records/15679731/files/GENOMES.csv.gz/content",
+            "bytes_read": 131072,
+            "total_bytes": 5227358,
+            "size_mb": 4.985,
+            "elapsed_s": 0.266,
+            "mb_per_s": 0.47,
+            "decode_note": "gzip-partial",
+            "preview_lines": [
+              "UNIQUEID,SITEID,SUBJID,LABID,ISOLATENO,SEQREPS,BELONGS_GPI,PER_SAMPLE_VCF_PRESENT,REGENOTYPED_VCF_PRESENT,CLOCKWORK_VERSION,TBI_INDEX,KMER_COUNTS,SNP_DISTANCE_TO_H37rV,SPECIES,LINEAGE_NAME,SUBLINEAGE_NAME,LINEAGE_PERCENTAGE,N_NULL,N_SNP,N_I",
+              "site.02.subj.0958.lab.22A197.iso.1,02,0958,22A197,1,197,True,True,True,0.8.3,True,False,1154.0,M. tuberculosis,Lineage 2,,71.28378378378379,4934,0,1154,104,0,14329,CRyPTIC,v1.31,MDR,RRURRRSSSSSSSSS,{'02-0958-22A197-1-14': 'a587bac9ad2a0ebd3",
+              "site.02.subj.0823.lab.2013241494.iso.1,02,0823,2013241494,1,241494,True,True,True,0.8.3,True,False,388.0,M. tuberculosis,Lineage 4,,95.70552147239265,2250,0,388,43,0,9442,CRyPTIC,v1.31,UNK,UUSUSSSSSSSSSSS,{'02-0823-2013241494-1-14': '698507",
+              "site.02.subj.0359.lab.222018-14.iso.1,02,0359,222018-14,1,14222018,True,True,True,0.8.3,True,False,1147.0,M. tuberculosis,Lineage 2,,95.6081081081081,3578,0,1147,118,0,13038,CRyPTIC,v1.31,UNK,SUSSSSSSUSSSSSS,{'02-0359-222018-14-1-14': '39c2",
+              "site.02.subj.0224.lab.2013221088.iso.1,02,0224,2013221088,1,13221088_2013221088,True,True,True,0.8.3,True,False,1193.0,M. tuberculosis,Lineage 2,,96.62162162162163,3529,0,1193,104,0,13201,CRyPTIC,v1.31,SUS,SSSSSSSSSSSSSSS,,/well/bag/jeffk/r",
+              "site.02.subj.0918.lab.22A153.iso.1,02,0918,22A153,1,153,True,True,True,0.8.3,True,False,1163.0,M. tuberculosis,Lineage 2,,96.28378378378379,4736,0,1163,121,0,13970,CRyPTIC,v1.31,MDR,RRRRSSUSUSSSSSS,{'02-0918-22A153-1-14': 'b48e27b23f8377c20"
+            ]
+          }
+        },
+        {
+          "key": "DST_MEASUREMENTS.csv.gz",
+          "size_bytes": 4409073,
+          "size_mb": 4.205,
+          "checksum": "md5:376859bbbad25acc43c08bfc71515aff",
+          "download_url": "https://zenodo.org/api/records/15679731/files/DST_MEASUREMENTS.csv.gz/content",
+          "probe": {
+            "ok": true,
+            "vault_sealed": false,
+            "status": 206,
+            "final_url": "https://zenodo.org/api/records/15679731/files/DST_MEASUREMENTS.csv.gz/content",
+            "bytes_read": 131072,
+            "total_bytes": 4409073,
+            "size_mb": 4.205,
+            "elapsed_s": 0.258,
+            "mb_per_s": 0.485,
+            "decode_note": "gzip-partial",
+            "preview_lines": [
+              ",UNIQUEID,DRUG,SOURCE,METHOD_1,METHOD_2,METHOD_3,METHOD_CC,METHOD_MIC,PHENOTYPE",
+              "0,site.05.subj.PSLM-0809.lab.SLM-069.iso.1,AMI,CRyPTIC,liquid media,microdilution plate,UKMYC5,1.0,>8,R",
+              "1,site.04.subj.00661.lab.707440.iso.1,AMI,CRyPTIC,liquid media,microdilution plate,UKMYC5,1.0,<=0.25,S",
+              "2,site.04.subj.00905.lab.715417.iso.1,AMI,CRyPTIC,liquid media,microdilution plate,UKMYC5,1.0,<=0.25,S",
+              "3,site.02.subj.0779.lab.2013232247.iso.1,AMI,CRyPTIC,liquid media,microdilution plate,UKMYC5,1.0,0.5,S",
+              "4,site.06.subj.06TB_0223.lab.06MIL0684.iso.1,AMI,CRyPTIC,liquid media,microdilution plate,UKMYC5,1.0,<=0.25,S"
+            ]
+          }
+        },
+        {
+          "key": "MUTATIONS_SAMPLE.csv.gz",
+          "size_bytes": 10328382,
+          "size_mb": 9.85,
+          "checksum": "md5:eecd4504b94587dc06be52f8abb65e46",
+          "download_url": "https://zenodo.org/api/records/15679731/files/MUTATIONS_SAMPLE.csv.gz/content"
+        },
+        {
+          "key": "UKMYC_GROWTH.csv.gz",
+          "size_bytes": 21482820,
+          "size_mb": 20.488,
+          "checksum": "md5:41f0747925d33a8a01e60982b65bfd46",
+          "download_url": "https://zenodo.org/api/records/15679731/files/UKMYC_GROWTH.csv.gz/content"
+        },
+        {
+          "key": "DST_SAMPLES.csv.gz",
+          "size_bytes": 1361916,
+          "size_mb": 1.299,
+          "checksum": "md5:cb68aa9741b6c863b17bf88c67fd436f",
+          "download_url": "https://zenodo.org/api/records/15679731/files/DST_SAMPLES.csv.gz/content"
+        },
+        {
+          "key": "COUNTRIES_LOOKUP.csv.gz",
+          "size_bytes": 4572,
+          "size_mb": 0.004,
+          "checksum": "md5:a6c0d7bea0a54cbb3c292dac9ecff94a",
+          "download_url": "https://zenodo.org/api/records/15679731/files/COUNTRIES_LOOKUP.csv.gz/content"
+        },
+        {
+          "key": "VARIANTS.csv.gz",
+          "size_bytes": 3033718016,
+          "size_mb": 2893.179,
+          "checksum": "md5:577b26418ea7fa0e633c1095aeed2124",
+          "download_url": "https://zenodo.org/api/records/15679731/files/VARIANTS.csv.gz/content",
+          "probe": {
+            "ok": true,
+            "vault_sealed": false,
+            "status": 206,
+            "final_url": "https://zenodo.org/api/records/15679731/files/VARIANTS.csv.gz/content",
+            "bytes_read": 131072,
+            "total_bytes": 3033718016,
+            "size_mb": 2893.179,
+            "elapsed_s": 0.27,
+            "mb_per_s": 0.463,
+            "decode_note": "gzip-partial",
+            "preview_lines": [
+              "UNIQUEID,VARIANT,IS_SNP,REF,ALT,GENOME_INDEX,GENE,ELEMENT_TYPE,MUTATION_TYPE,POSITION,NUCLEOTIDE_NUMBER,AMINO_ACID_NUMBER,ASSOCIATED_WITH_GENE,IN_PROMOTER,IN_CDS,IS_INDEL,IS_HET,IS_NULL,IS_FILTER_PASS,INDEL_LENGTH,INDEL_1,INDEL_2,DP,COVERAG",
+              "site.02.subj.0958.lab.22A197.iso.1,1849c>a,True,c,a,1849,,,SNP,,,,False,False,False,False,False,False,True,,None,None,287.0,287,1.0367000102996826,1.0,2333.360107421875,61.52000045776367,02",
+              "site.02.subj.0958.lab.22A197.iso.1,1977a>g,True,a,g,1977,dnaN,GENE,SNP,-75.0,-75.0,,True,True,False,False,False,False,True,,None,None,292.0,292,1.0547000169754028,1.0,2364.199951171875,65.36000061035156,02",
+              "site.02.subj.0958.lab.22A197.iso.1,4013t>c,True,t,c,4013,recF,GENE,SNP,245.0,734.0,245.0,True,False,True,False,False,False,True,,None,None,254.0,254,0.9175000190734863,1.0,2127.550048828125,35.02000045776367,02",
+              "site.02.subj.0958.lab.22A197.iso.1,7362g>c,True,g,c,7362,gyrA,GENE,SNP,21.0,61.0,21.0,True,False,True,False,False,False,True,,None,None,279.0,279,1.0077999830245972,1.0,2283.830078125,55.709999084472656,02",
+              "site.02.subj.0958.lab.22A197.iso.1,7585g>c,True,g,c,7585,gyrA,GENE,SNP,95.0,284.0,95.0,True,False,True,False,False,False,True,,None,None,274.0,274,0.9897000193595886,1.0,2252.760009765625,51.68000030517578,02"
+            ]
+          }
+        },
+        {
+          "key": "MUTATIONS.csv.gz",
+          "size_bytes": 1486015433,
+          "size_mb": 1417.175,
+          "checksum": "md5:c22908f449130ddfc37413ebdda22fe9",
+          "download_url": "https://zenodo.org/api/records/15679731/files/MUTATIONS.csv.gz/content",
+          "probe": {
+            "ok": true,
+            "vault_sealed": false,
+            "status": 206,
+            "final_url": "https://zenodo.org/api/records/15679731/files/MUTATIONS.csv.gz/content",
+            "bytes_read": 131072,
+            "total_bytes": 1486015433,
+            "size_mb": 1417.175,
+            "elapsed_s": 0.293,
+            "mb_per_s": 0.426,
+            "decode_note": "gzip-partial",
+            "preview_lines": [
+              "UNIQUEID,GENE,MUTATION,POSITION,AMINO_ACID_NUMBER,GENOME_INDEX,NUCLEOTIDE_NUMBER,REF,ALT,IS_SNP,IS_INDEL,IN_CDS,IN_PROMOTER,IS_SYNONYMOUS,IS_NONSYNONYMOUS,IS_HET,IS_NULL,IS_FILTER_PASS,ELEMENT_TYPE,MUTATION_TYPE,INDEL_LENGTH,INDEL_1,INDEL_2",
+              "site.02.subj.0958.lab.22A197.iso.1,35kd_ag,Q270!,270.0,270.0,,,cag,tag,True,False,True,False,False,True,False,False,True,GENE,AAM,,,,02,1",
+              "site.02.subj.0958.lab.22A197.iso.1,PE1,L485L,485.0,485.0,,,ctg,ttg,True,False,True,False,True,False,False,False,True,GENE,AAM,,,,02,1",
+              "site.02.subj.0958.lab.22A197.iso.1,PE12,R67Q,67.0,67.0,,,cgg,cag,True,False,True,False,False,True,False,False,True,GENE,AAM,,,,02,1",
+              "site.02.subj.0958.lab.22A197.iso.1,PE14,A106A,106.0,106.0,,,gca,gcc,True,False,True,False,True,False,False,False,True,GENE,AAM,,,,02,1",
+              "site.02.subj.0958.lab.22A197.iso.1,PE16,A96A,96.0,96.0,,,gcg,gct,True,False,True,False,True,False,False,False,True,GENE,AAM,,,,02,1"
+            ]
+          }
+        },
+        {
+          "key": "UKMYC_PHENOTYPES.csv.gz",
+          "size_bytes": 4029658,
+          "size_mb": 3.843,
+          "checksum": "md5:abce384a79dde87780c0032065aae8c3",
+          "download_url": "https://zenodo.org/api/records/15679731/files/UKMYC_PHENOTYPES.csv.gz/content"
+        },
+        {
+          "key": "SAMPLES.csv.gz",
+          "size_bytes": 250429,
+          "size_mb": 0.239,
+          "checksum": "md5:915527ef1b24222711d77a16e498d317",
+          "download_url": "https://zenodo.org/api/records/15679731/files/SAMPLES.csv.gz/content"
+        },
+        {
+          "key": "DRUG_CODES.csv.gz",
+          "size_bytes": 385,
+          "size_mb": 0.0,
+          "checksum": "md5:c1a863f518c41a6ec04e652d3fccc6d5",
+          "download_url": "https://zenodo.org/api/records/15679731/files/DRUG_CODES.csv.gz/content"
+        },
+        {
+          "key": "EFFECTS.csv.gz",
+          "size_bytes": 191897675,
+          "size_mb": 183.008,
+          "checksum": "md5:03a03698c1acc20dcb768282a8ca9282",
+          "download_url": "https://zenodo.org/api/records/15679731/files/EFFECTS.csv.gz/content",
+          "probe": {
+            "ok": true,
+            "vault_sealed": false,
+            "status": 206,
+            "final_url": "https://zenodo.org/api/records/15679731/files/EFFECTS.csv.gz/content",
+            "bytes_read": 131072,
+            "total_bytes": 191897675,
+            "size_mb": 183.008,
+            "elapsed_s": 0.268,
+            "mb_per_s": 0.466,
+            "decode_note": "gzip-partial",
+            "preview_lines": [
+              "UNIQUEID,DRUG,GENE,MUTATION,CATALOGUE_NAME,CATALOGUE_VERSION,CATALOGUE_GRAMMAR,SITEID,PREDICTION,DEFAULT_CATALOGUE",
+              "site.02.subj.0958.lab.22A197.iso.1,PZA,PPE35,A391O,CRyPTIC,v1.31,GARC1,02,U,True",
+              "site.02.subj.0958.lab.22A197.iso.1,PZA,PPE35,L896S,CRyPTIC,v1.31,GARC1,02,U,True",
+              "site.02.subj.0958.lab.22A197.iso.1,BDQ,Rv1816,D70G,CRyPTIC,v1.31,GARC1,02,U,True",
+              "site.02.subj.0958.lab.22A197.iso.1,PAS,Rv1816,D70G,CRyPTIC,v1.31,GARC1,02,U,True",
+              "site.02.subj.0958.lab.22A197.iso.1,CFZ,Rv1816,D70G,CRyPTIC,v1.31,GARC1,02,U,True"
+            ]
+          }
+        },
+        {
+          "key": "SITES.csv.gz",
+          "size_bytes": 1325,
+          "size_mb": 0.001,
+          "checksum": "md5:bdcdf5c1d98ca1e821ba5aa8631ebe4d",
+          "download_url": "https://zenodo.org/api/records/15679731/files/SITES.csv.gz/content"
+        },
+        {
+          "key": "VARIANTS_SAMPLE.csv.gz",
+          "size_bytes": 20933481,
+          "size_mb": 19.964,
+          "checksum": "md5:9e8b67cc7b42e40bd96cbd9b07c1515a",
+          "download_url": "https://zenodo.org/api/records/15679731/files/VARIANTS_SAMPLE.csv.gz/content"
+        },
+        {
+          "key": "PREDICTIONS.csv.gz",
+          "size_bytes": 30652918,
+          "size_mb": 29.233,
+          "checksum": "md5:117970815fdd9646b391d2b00eda30bc",
+          "download_url": "https://zenodo.org/api/records/15679731/files/PREDICTIONS.csv.gz/content"
+        },
+        {
+          "key": "SUBJECTS.csv.gz",
+          "size_bytes": 55682,
+          "size_mb": 0.053,
+          "checksum": "md5:8eb1accb0d8c42af44db71239e7ae94c",
+          "download_url": "https://zenodo.org/api/records/15679731/files/SUBJECTS.csv.gz/content"
+        },
+        {
+          "key": "PLATE_LAYOUT.csv.gz",
+          "size_bytes": 1241,
+          "size_mb": 0.001,
+          "checksum": "md5:e6ff5063111eba4896b6ac3aa45e42bb",
+          "download_url": "https://zenodo.org/api/records/15679731/files/PLATE_LAYOUT.csv.gz/content"
+        },
+        {
+          "key": "DATA_SCHEMA.pdf",
+          "size_bytes": 96938,
+          "size_mb": 0.092,
+          "checksum": "md5:e978ba40e6af68d6e6b3c00381f7bce7",
+          "download_url": "https://zenodo.org/api/records/15679731/files/DATA_SCHEMA.pdf/content"
+        }
+      ]
+    },
+    "zenodo_15679730": {
+      "record_id": "15679730",
+      "label": "CRyPTIC M. tb schema record",
+      "ok": true,
+      "title": "The CRyPTIC Consortium Dataset",
+      "doi": "10.5281/zenodo.22128395",
+      "license": "cc-by-4.0",
+      "publication_date": "2026-09-12",
+      "n_files": 22,
+      "total_bytes": 4488966058,
+      "total_mb": 4281.012,
+      "files": [
+        {
+          "key": "VCF_FILES.tar.gz",
+          "size_bytes": 1581631072,
+          "size_mb": 1508.361,
+          "checksum": "md5:e42c81cc8d9b245b15635baec241494a",
+          "download_url": "https://zenodo.org/api/records/22128395/files/VCF_FILES.tar.gz/content"
+        },
+        {
+          "key": "DRUG_CODES.csv.gz",
+          "size_bytes": 385,
+          "size_mb": 0.0,
+          "checksum": "md5:923d3a193df21698bd6a00f857ab337e",
+          "download_url": "https://zenodo.org/api/records/22128395/files/DRUG_CODES.csv.gz/content"
+        },
+        {
+          "key": "WGS_SAMPLES.parquet",
+          "size_bytes": 9410557,
+          "size_mb": 8.975,
+          "checksum": "md5:ea798f4cfc28525cf394ff9196c93021",
+          "download_url": "https://zenodo.org/api/records/22128395/files/WGS_SAMPLES.parquet/content"
+        },
+        {
+          "key": "DST_SAMPLES.parquet",
+          "size_bytes": 820473,
+          "size_mb": 0.782,
+          "checksum": "md5:afa5d4d67e0e9ea9e4f325f06d815e9a",
+          "download_url": "https://zenodo.org/api/records/22128395/files/DST_SAMPLES.parquet/content"
+        },
+        {
+          "key": "GENOMES.parquet",
+          "size_bytes": 2604147,
+          "size_mb": 2.484,
+          "checksum": "md5:ebd82e85f71e36de5da10e776b6afe4e",
+          "download_url": "https://zenodo.org/api/records/22128395/files/GENOMES.parquet/content"
+        },
+        {
+          "key": "PREDICTIONS.parquet",
+          "size_bytes": 2437698,
+          "size_mb": 2.325,
+          "checksum": "md5:a9eff6b9c527b87a075f2973d052963c",
+          "download_url": "https://zenodo.org/api/records/22128395/files/PREDICTIONS.parquet/content"
+        },
+        {
+          "key": "DST_MEASUREMENTS.parquet",
+          "size_bytes": 2723899,
+          "size_mb": 2.598,
+          "checksum": "md5:45b4501ea7c3925af565dbbc6188dec0",
+          "download_url": "https://zenodo.org/api/records/22128395/files/DST_MEASUREMENTS.parquet/content"
+        },
+        {
+          "key": "PLATE_LAYOUT.parquet",
+          "size_bytes": 5916,
+          "size_mb": 0.006,
+          "checksum": "md5:cb403c7517ec847467b7980cbc3e5389",
+          "download_url": "https://zenodo.org/api/records/22128395/files/PLATE_LAYOUT.parquet/content"
+        },
+        {
+          "key": "VARIANTS.parquet",
+          "size_bytes": 1290915338,
+          "size_mb": 1231.113,
+          "checksum": "md5:45dcd2628e147f90391fb37cdebb845b",
+          "download_url": "https://zenodo.org/api/records/22128395/files/VARIANTS.parquet/content"
+        },
+        {
+          "key": "BASHTHEBUG.parquet",
+          "size_bytes": 3745239,
+          "size_mb": 3.572,
+          "checksum": "md5:aa8b8eb4ac63d5473b2d8cc82a6f8a69",
+          "download_url": "https://zenodo.org/api/records/22128395/files/BASHTHEBUG.parquet/content"
+        },
+        {
+          "key": "BASHTHEBUG_CLASSIFICATIONS.parquet",
+          "size_bytes": 162083535,
+          "size_mb": 154.575,
+          "checksum": "md5:079413ecb6bc172ab97a0445f8556db5",
+          "download_url": "https://zenodo.org/api/records/22128395/files/BASHTHEBUG_CLASSIFICATIONS.parquet/content"
+        },
+        {
+          "key": "UKMYC_PLATES.parquet",
+          "size_bytes": 2388028,
+          "size_mb": 2.277,
+          "checksum": "md5:7b2880f45079c74e88aa4d12c1c18167",
+          "download_url": "https://zenodo.org/api/records/22128395/files/UKMYC_PLATES.parquet/content"
+        },
+        {
+          "key": "SITES.csv.gz",
+          "size_bytes": 1325,
+          "size_mb": 0.001,
+          "checksum": "md5:c24c882c8988b5af9940232ada27fb60",
+          "download_url": "https://zenodo.org/api/records/22128395/files/SITES.csv.gz/content"
+        },
+        {
+          "key": "UKMYC_PHENOTYPES.parquet",
+          "size_bytes": 1559813,
+          "size_mb": 1.488,
+          "checksum": "md5:020b6c0af6c05e19610a59f5ef97b832",
+          "download_url": "https://zenodo.org/api/records/22128395/files/UKMYC_PHENOTYPES.parquet/content"
+        },
+        {
+          "key": "MUTATIONS.parquet",
+          "size_bytes": 1062006199,
+          "size_mb": 1012.808,
+          "checksum": "md5:d5feeeae14304006ba67aaaef84cff03",
+          "download_url": "https://zenodo.org/api/records/22128395/files/MUTATIONS.parquet/content"
+        },
+        {
+          "key": "COUNTRIES_LOOKUP.csv.gz",
+          "size_bytes": 4572,
+          "size_mb": 0.004,
+          "checksum": "md5:693cbffe95d305499779e09d7bb903e6",
+          "download_url": "https://zenodo.org/api/records/22128395/files/COUNTRIES_LOOKUP.csv.gz/content"
+        },
+        {
+          "key": "UKMYC_GROWTH.parquet",
+          "size_bytes": 15076046,
+          "size_mb": 14.378,
+          "checksum": "md5:403ba6d904a3846b8d2535be2de4785a",
+          "download_url": "https://zenodo.org/api/records/22128395/files/UKMYC_GROWTH.parquet/content"
+        },
+        {
+          "key": "EFFECTS.parquet",
+          "size_bytes": 5871434,
+          "size_mb": 5.599,
+          "checksum": "md5:15bc4e893c0dbcf417cd6e7c94e34517",
+          "download_url": "https://zenodo.org/api/records/22128395/files/EFFECTS.parquet/content"
+        },
+        {
+          "key": "RELEASE_NOTES.md",
+          "size_bytes": 21958,
+          "size_mb": 0.021,
+          "checksum": "md5:1e3af0fc65608aaaaee9e89f219890d7",
+          "download_url": "https://zenodo.org/api/records/22128395/files/RELEASE_NOTES.md/content"
+        },
+        {
+          "key": "NC_000962.3.fasta",
+          "size_bytes": 4474618,
+          "size_mb": 4.267,
+          "checksum": "md5:e51ec80710a07b144cc60affab8a208f",
+          "download_url": "https://zenodo.org/api/records/22128395/files/NC_000962.3.fasta/content"
+        },
+        {
+          "key": "FASTA_FILES.encoded.gz",
+          "size_bytes": 341081287,
+          "size_mb": 325.28,
+          "checksum": "md5:98a05d93a0aa1e7cd855e5de27c79613",
+          "download_url": "https://zenodo.org/api/records/22128395/files/FASTA_FILES.encoded.gz/content"
+        },
+        {
+          "key": "DATA_SCHEMA.pdf",
+          "size_bytes": 102519,
+          "size_mb": 0.098,
+          "checksum": "md5:b08e8537261a4a733dbbaac8f13d5a6a",
+          "download_url": "https://zenodo.org/api/records/22128395/files/DATA_SCHEMA.pdf/content"
+        }
+      ]
+    }
+  },
+  "ngonorrhoeae": {
+    "zenodo_2618836": {
+      "record_id": "2618836",
+      "label": "Schubert et al. 2019 / GISP N. gonorrhoeae",
+      "ok": true,
+      "title": "Data for \"Genomic Epidemiology of Gonococcal Resistance to Extended-Spectrum Cephalosporins, Macrolides, and Fluoroquinolones in the United States, 2000-2013\"",
+      "doi": "10.5281/zenodo.2618836",
+      "license": "cc-by-4.0",
+      "publication_date": "2019-03-22",
+      "n_files": 2,
+      "total_bytes": 725592522,
+      "total_mb": 691.979,
+      "files": [
+        {
+          "key": "gcgs.tree.nw",
+          "size_bytes": 31177,
+          "size_mb": 0.03,
+          "checksum": "md5:2d8c2023213151a88abb3b9f5f0a97ed",
+          "download_url": "https://zenodo.org/api/records/2618836/files/gcgs.tree.nw/content"
+        },
+        {
+          "key": "gcgs-contigs.tar.gz",
+          "size_bytes": 725561345,
+          "size_mb": 691.949,
+          "checksum": "md5:fb93e97d22814f2dbe008dbeb2efd72c",
+          "download_url": "https://zenodo.org/api/records/2618836/files/gcgs-contigs.tar.gz/content"
+        }
+      ]
+    },
+    "github_rase_gisp": {
+      "repo": "c2-d2/rase-db-ngonorrhoeae-gisp",
+      "label": "GISP N. gonorrhoeae RASE DB (assemblies, tree, BAPS, MICs)",
+      "ok": true,
+      "default_branch": "master",
+      "description": null,
+      "size_kb": 508977,
+      "license": "MIT",
+      "root_entries": [
+        {
+          "name": ".gitignore",
+          "type": "file",
+          "size": 1215
+        },
+        {
+          "name": ".gitmodules",
+          "type": "file",
+          "size": 69
+        },
+        {
+          "name": "LICENSE",
+          "type": "file",
+          "size": 1125
+        },
+        {
+          "name": "Makefile",
+          "type": "file",
+          "size": 1441
+        },
+        {
+          "name": "Snakefile",
+          "type": "file",
+          "size": 497
+        },
+        {
+          "name": "_output",
+          "type": "dir",
+          "size": 0
+        },
+        {
+          "name": "conf.mk",
+          "type": "file",
+          "size": 763
+        },
+        {
+          "name": "docs",
+          "type": "dir",
+          "size": 0
+        },
+        {
+          "name": "index",
+          "type": "dir",
+          "size": 0
+        },
+        {
+          "name": "init.mk",
+          "type": "file",
+          "size": 509
+        },
+        {
+          "name": "isolates",
+          "type": "dir",
+          "size": 0
+        },
+        {
+          "name": "plots",
+          "type": "dir",
+          "size": 0
+        },
+        {
+          "name": "published",
+          "type": "dir",
+          "size": 0
+        },
+        {
+          "name": "rase",
+          "type": "file",
+          "size": 0
+        },
+        {
+          "name": "readme.md",
+          "type": "file",
+          "size": 1899
+        },
+        {
+          "name": "resistance",
+          "type": "dir",
+          "size": 0
+        },
+        {
+          "name": "tree",
+          "type": "dir",
+          "size": 0
+        },
+        {
+          "name": "unpublished",
+          "type": "dir",
+          "size": 0
+        }
+      ],
+      "subpaths": {
+        "isolates": [
+          {
+            "name": ".gitignore",
+            "type": "file",
+            "size": 5,
+            "download_url": "https://raw.githubusercontent.com/c2-d2/rase-db-ngonorrhoeae-gisp/master/isolates/.gitignore"
+          },
+          {
+            "name": "Makefile",
+            "type": "file",
+            "size": 185,
+            "download_url": "https://raw.githubusercontent.com/c2-d2/rase-db-ngonorrhoeae-gisp/master/isolates/Makefile"
+          },
+          {
+            "name": "contigs",
+            "type": "dir",
+            "size": 0,
+            "download_url": null
+          },
+          {
+            "name": "remove_plasmids.sh",
+            "type": "file",
+            "size": 443,
+            "download_url": "https://raw.githubusercontent.com/c2-d2/rase-db-ngonorrhoeae-gisp/master/isolates/remove_plasmids.sh"
+          }
+        ],
+        "metadata": {
+          "error": "HTTP Error 404: Not Found"
+        },
+        "data": {
+          "error": "HTTP Error 404: Not Found"
+        }
+      }
+    },
+    "github_gradlab_mtrD": {
+      "repo": "gradlab/mtrD-resistance",
+      "label": "Ma et al. 2020 / Grad lab N. gonorrhoeae mtrD resistance",
+      "ok": true,
+      "default_branch": "master",
+      "description": "Code to reproduce analyses in Ma and Mortimer et al., 2020 (\"Efflux pump antibiotic binding site mutations are associated with azithromycin nonsusceptibility in clinical Neisseria gonorrhoeae isolates\").",
+      "size_kb": 1584,
+      "license": "MIT",
+      "root_entries": [
+        {
+          "name": "LICENSE.txt",
+          "type": "file",
+          "size": 1068
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "size": 595
+        },
+        {
+          "name": "blast",
+          "type": "dir",
+          "size": 0
+        },
+        {
+          "name": "distances",
+          "type": "dir",
+          "size": 0
+        },
+        {
+          "name": "metadata",
+          "type": "dir",
+          "size": 0
+        },
+        {
+          "name": "mtrD-resistance-notebook.ipynb",
+          "type": "file",
+          "size": 129616
+        },
+        {
+          "name": "mtrD",
+          "type": "dir",
+          "size": 0
+        },
+        {
+          "name": "scripts",
+          "type": "dir",
+          "size": 0
+        }
+      ],
+      "subpaths": {
+        "data": {
+          "error": "HTTP Error 404: Not Found"
+        },
+        "metadata": [
+          {
+            "name": "2020-04-27_Supplementary-Table-6_Global-Strain-Collection.csv",
+            "type": "file",
+            "size": 544404,
+            "download_url": "https://raw.githubusercontent.com/gradlab/mtrD-resistance/master/metadata/2020-04-27_Supplementary-Table-6_Global-Strain-Collection.csv"
+          },
+          {
+            "name": "combined-covariates.csv",
+            "type": "file",
+            "size": 438275,
+            "download_url": "https://raw.githubusercontent.com/gradlab/mtrD-resistance/master/metadata/combined-covariates.csv"
+          },
+          {
+            "name": "strain-table-filtered.csv",
+            "type": "file",
+            "size": 725551,
+            "download_url": "https://raw.githubusercontent.com/gradlab/mtrD-resistance/master/metadata/strain-table-filtered.csv"
+          }
+        ]
+      }
+    },
+    "github_gradlab_gc_gwas": {
+      "repo": "gradlab/gwas",
+      "label": "Grad lab N. gonorrhoeae GWAS (if exists)",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    }
+  },
+  "spneumoniae_conditional": {
+    "figshare_14091179_vault_head": {
+      "ok": true,
+      "vault_sealed": true,
+      "status": 200,
+      "final_url": "https://44c1cec316ec56bca76dfd65d2882b20.r2.cloudflarestorage.com/figshare-com-storage/14091179/pyseer_tutorial.tar.bz2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ff06dacca0bd4b78c42274ace031d878/20261202/auto/s3/aws4_request&X-Amz-Date=20261202T164948Z&X-Amz-Expires=10&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22pyseer_tutorial.tar.bz2%22&response-content-type=application%2Foctet-stream&X-Amz-Signature=c31609e9de76dc65752a6122fdeed9634aa7027fc3d2837f049011634e1ad7c8",
+      "content_length": 395485754,
+      "size_mb": 377.165,
+      "elapsed_s": 0.324
+    },
+    "github_spn_pbp": {
+      "repo": "pathogenwatch-oss/spn-resistance-pbp",
+      "label": "Pathogenwatch S. pneumoniae PBP resistance",
+      "ok": true,
+      "default_branch": "main",
+      "description": "PBP resistance assignment for Streptococcus pneumoniae",
+      "size_kb": 222897,
+      "license": "NOASSERTION",
+      "root_entries": [
+        {
+          "name": ".dockerignore",
+          "type": "file",
+          "size": 1996
+        },
+        {
+          "name": ".github",
+          "type": "dir",
+          "size": 0
+        },
+        {
+          "name": ".gitignore",
+          "type": "file",
+          "size": 2306
+        },
+        {
+          "name": "Dockerfile",
+          "type": "file",
+          "size": 2893
+        },
+        {
+          "name": "ExtractGene.pl",
+          "type": "file",
+          "size": 10351
+        },
+        {
+          "name": "LICENSE",
+          "type": "file",
+          "size": 1692
+        },
+        {
+          "name": "PBP-Gene_Typer.pl",
+          "type": "file",
+          "size": 14544
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "size": 4032
+        },
+        {
+          "name": "SPN_Reference_DB",
+          "type": "dir",
+          "size": 0
+        },
+        {
+          "name": "bLactam_MIC_Rscripts",
+          "type": "dir",
+          "size": 0
+        },
+        {
+          "name": "entrypoint.sh",
+          "type": "file",
+          "size": 500
+        },
+        {
+          "name": "install_r_dependencies.R",
+          "type": "file",
+          "size": 1086
+        },
+        {
+          "name": "pw_wrapper.sh",
+          "type": "file",
+          "size": 1722
+        },
+        {
+          "name": "tests",
+          "type": "dir",
+          "size": 0
+        },
+        {
+          "name": "to_json.pl",
+          "type": "file",
+          "size": 1145
+        },
+        {
+          "name": "transeq.pl",
+          "type": "file",
+          "size": 4037
+        }
+      ],
+      "subpaths": {
+        "data": {
+          "error": "HTTP Error 404: Not Found"
+        }
+      }
+    },
+    "github_gps": {
+      "repo": "GlobalPneumoSeq/GPS_metadata",
+      "label": "GPS metadata repo check",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    }
+  }
+}

@@ -49,17 +49,30 @@ Before advancing from `CP0` to `CP1`, `pilot/cp0_splits_and_power.py` computes p
 *(To be populated programmatically during `CP0` by `pilot/cp0_write_registry.py`; do not hand-edit between the markers.)*
 
 <!-- REGISTRY:BEGIN -->
-*Pending `Pass 1` audit clearance and `CP0` execution (`pilot/cp0_splits_and_power.py` → `pilot/cp0_write_registry.py`). Zero datasets downloaded or inspected yet.*
+*Written programmatically by `pilot/cp0_write_registry.py` from `results/cp0_splits_and_power.json` (`2026-12-02T18:38:44Z`); hashes recorded in `splits/SHA256SUMS.txt`.*
 
-| Pathogen / Arm | Split | Manifest | Post-Filter $N$ | Primary $n_{11}$ | `eff_clades` | Ceil(1,1) / Nonbase Floor | `MDE_80%` ($\log_2$ / $\Delta R^2$ / ME) | `CP0` Abort Rule | SHA256 | Seal Status |
+*M. tb* split: site-level then <=50-SNP atomic components (`421` isolates moved; realized DEV/VAL_DEV/VAULT = `{'DEV': 0.5051, 'VAL_DEV': 0.1941, 'VAULT_FINAL': 0.3008}`). GISP: BAPS-atomic, DEV/VAL = `0.8018`/`0.1982` vs 0.70/0.30 target; >=20-SNP buffer unverified.*
+
+| Pathogen / Arm | Split | Manifest | Post-Filter $N$ | Primary $n_{11}$ | `eff_clades` | Ceil($c_{primary}$) / Nonbase Floor | `MDE_80%` ($\log_2$ / $\Delta R^2$ / ME) | `CP0` Abort Rule | SHA256 | Seal Status |
 |---|---|---|---:|---:|---:|---|---|---|---|---|
-| *M. tb* (CRyPTIC) | `DEV` | `splits/mtb_dev_manifest.tsv` | pending | pending | pending | pending | pending | pending | pending | `PENDING (CP0)` |
-| *M. tb* (CRyPTIC) | `VAL_DEV` | `splits/mtb_val_dev_manifest.tsv` | pending | — | — | — | — | — | pending | `PENDING (CP0)` |
-| *M. tb* (CRyPTIC) | `VAULT_FINAL` | `splits/mtb_vault_final_manifest.tsv` | sealed | — | — | — | — | — | pending | **`SEALED (POST-CP3)`** |
-| *N. gonorrhoeae* (GISP) | `DEV` | `splits/ngon_dev_manifest.tsv` | pending | pending | pending | pending | pending | pending | pending | `PENDING (CP0)` |
-| *N. gonorrhoeae* (GISP) | `VAL_DEV` | `splits/ngon_val_dev_manifest.tsv` | pending | — | — | — | — | — | pending | `PENDING (CP0)` |
-| *N. gonorrhoeae* (External non-US) | `VAULT_FINAL` | `splits/ngon_vault_final_manifest.tsv` | sealed | — | — | — | — | — | pending | **`SEALED (POST-CP3)`** |
-| *S. pneumoniae* (Conditional) | `DEV` / `VAL_DEV` / `VAULT_FINAL` | `splits/spn_*_manifest.tsv` | pending (`CP0` `<15 GB` gate) | pending | pending | pending | pending | pending | pending | `CONDITIONAL / SEALED` |
+| *M. tb* (`Rv0678×mmpL5` BDQ) | `DEV` | `splits/mtb_dev_manifest.tsv` | 5137 | 26 | 0.483 | 0.0 / 0.95 | 1.9693 / 0.01028 / 0.002 | **ABORT** | `f5664e0c5dbd2016…` | `OPEN (CP0)` |
+| *M. tb* (`Rv0678×mmpL5` CFZ) | `DEV` | `splits/mtb_dev_manifest.tsv` | 5096 | 25 | 0.488 | 0.0 / 1.0 | 1.6174 / 0.01204 / 0.00202 | **ABORT** | `f5664e0c5dbd2016…` | `OPEN (CP0)` |
+| *M. tb* (`eis` prom×LoF KAN) | `DEV` | `splits/mtb_dev_manifest.tsv` | 5686 | 2 | 3.245 | 0.0 / 1.0 | 10.3362 / 0.02684 / 0.00194 | **ABORT** | `f5664e0c5dbd2016…` | `OPEN (CP0)` |
+| *M. tb* (`embB×embA/ubiA` EMB) | `DEV` | `splits/mtb_dev_manifest.tsv` | 4740 | 200 | 111.306 | 0.565 / 0.0069 | 0.4935 / 0.00308 / — | **CONTINUE** | `f5664e0c5dbd2016…` | `OPEN (CP0)` |
+| *M. tb* (`inhA×katG` INH) | `DEV` | `splits/mtb_dev_manifest.tsv` | 5710 | 429 | 31.061 | 0.697 / 0.1755 | 1.1628 / 0.00364 / — | **CONTINUE** | `f5664e0c5dbd2016…` | `OPEN (CP0)` |
+| *M. tb* (`rpoB×rpoC` RIF negctrl) | `DEV` | `splits/mtb_dev_manifest.tsv` | 5430 | 1197 | 51.746 | 0.9507 / 0.4287 | 1.4127 / 0.00792 / — | **ABORT** | `f5664e0c5dbd2016…` | `OPEN (CP0)` |
+| *M. tb* (`gyrA QRDR×gyrB` LEV) | `DEV` | `splits/mtb_dev_manifest.tsv` | 4942 | 52 | 29.934 | 0.4231 / 0.0215 | 0.6917 / 0.00186 / — | **CONTINUE** | `f5664e0c5dbd2016…` | `OPEN (CP0)` |
+| *M. tb* (CRyPTIC) | `VAL_DEV` | `splits/mtb_val_dev_manifest.tsv` | 2425 | — | — | — | — | — | `f02b899a07723e4c…` | `OPEN (CP1+)` |
+| *M. tb* (CRyPTIC) | `VAULT_FINAL` | `splits/mtb_vault_final_manifest.tsv` | 3758 (IDs only) | — | — | — | — | — | `6bdd0f949633ce55…` | **`SEALED (POST-CP3)`** |
+| *N. gonorrhoeae* (`porB×mtrR` CRO) | `DEV` | `splits/ngon_dev_manifest.tsv` | 882 | 678 | 26.214 | 0.0 / 0.0 | 1.4354 / 0.01986 / — | **ABORT** | `34709eb00360432f…` | `OPEN (CP0)` |
+| *N. gonorrhoeae* (`porB×mtrR` CFX) | `DEV` | `splits/ngon_dev_manifest.tsv` | 825 | 628 | 25.876 | 0.0 / 0.0 | 1.6238 / 0.01537 / — | **ABORT** | `34709eb00360432f…` | `OPEN (CP0)` |
+| *N. gonorrhoeae* (`penA×mtrR` CRO) | `DEV` | `splits/ngon_dev_manifest.tsv` | 882 | 293 | 2.049 | 0.0 / 0.0 | 1.5829 / 0.01177 / — | **ABORT** | `34709eb00360432f…` | `OPEN (CP0)` |
+| *N. gonorrhoeae* (`pbp2×porB` CRO) | `DEV` | `splits/ngon_dev_manifest.tsv` | 882 | 314 | 2.244 | 0.0 / 0.0 | 0.9116 / 0.01559 / — | **ABORT** | `34709eb00360432f…` | `OPEN (CP0)` |
+| *N. gonorrhoeae* (`gyrA×parC` CIP) | `DEV` | `splits/ngon_dev_manifest.tsv` | 882 | 550 | 1.719 | 0.0 / 0.0 | — / — / — | **ABORT** | `34709eb00360432f…` | `OPEN (CP0)` |
+| *N. gonorrhoeae* (`mtrp×mtrD` AZI Gate 2) | `DEV` | `splits/ngon_dev_manifest.tsv` | 882 | 10 | 9.684 | 0.0 / 0.0 | — / — / — | **UNIDENTIFIABLE_EMPTY_CELL** | `34709eb00360432f…` | `OPEN (CP0)` |
+| *N. gonorrhoeae* (GISP) | `VAL_DEV` | `splits/ngon_val_dev_manifest.tsv` | 218 | — | — | — | — | — | `8d544f946ada822e…` | `OPEN (CP1+)` |
+| *N. gonorrhoeae* (External non-US) | `VAULT_FINAL` | `splits/ngon_vault_final_manifest.tsv` | 2837 (IDs only) | — | — | — | — | — | `da13262c077fddb9…` | **`SEALED (POST-CP3)`** |
+| *S. pneumoniae* (Conditional) | `DROPPED` | — | — | — | — | — | — | **DROPPED_AT_CP0 (no packaged <15 GB core-SNP + MIC bundle)** | — | `DROPPED` |
 <!-- REGISTRY:END -->
 
 ---

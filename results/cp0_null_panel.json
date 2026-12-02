@@ -1,0 +1,177 @@
+{
+  "generated_utc": "2026-12-02T19:00:38Z",
+  "gate1_verdict": "FAIL",
+  "gate1_reasons": [
+    "synthetic raw alpha_syn=0.538 (Wilson upper 0.5812) > 0.065/0.080",
+    "oracle2_iid_perm did not inflate (toggled FWER=0.2286 <= 0.50)",
+    "real-panel clause NOT EVALUABLE: P_avail=7 < 100 pre-registered panels"
+  ],
+  "null_rule_primary_raw_DIAGNOSTIC_if_P_lt_100": "FAIL",
+  "null_rule_secondary_post_quarantine": "PASS",
+  "all_5_oracles_pass": false,
+  "real_genome_mtb_nulls": {
+    "p_panels": 7,
+    "drugs": [
+      "RIF",
+      "INH",
+      "EMB",
+      "KAN",
+      "BDQ"
+    ],
+    "n_boot": 250,
+    "per_drug": {
+      "RIF": {
+        "n_obs": 5430,
+        "n_panels_tested": 7,
+        "floor_frac": 0.3127,
+        "ceil_frac": 0.3705,
+        "h2_lro": 0.8694,
+        "fwer_full": 0.2857,
+        "fwer_no_kinship": 0.7143,
+        "fwer_iid_perm": 0.2857,
+        "fwer_full_post_quarantine": 0.0,
+        "elapsed_s": 90.4
+      },
+      "INH": {
+        "n_obs": 5710,
+        "n_panels_tested": 7,
+        "floor_frac": 0.227,
+        "ceil_frac": 0.1622,
+        "h2_lro": 0.8722,
+        "fwer_full": 0.2857,
+        "fwer_no_kinship": 0.7143,
+        "fwer_iid_perm": 0.2857,
+        "fwer_full_post_quarantine": 0.1429,
+        "elapsed_s": 87.4
+      },
+      "EMB": {
+        "n_obs": 4740,
+        "n_panels_tested": 7,
+        "floor_frac": 0.003,
+        "ceil_frac": 0.0812,
+        "h2_lro": 0.7855,
+        "fwer_full": 0.0,
+        "fwer_no_kinship": 0.5714,
+        "fwer_iid_perm": 0.1429,
+        "fwer_full_post_quarantine": 0.0,
+        "elapsed_s": 47.7
+      },
+      "KAN": {
+        "n_obs": 5686,
+        "n_panels_tested": 7,
+        "floor_frac": 0.3579,
+        "ceil_frac": 0.0598,
+        "h2_lro": 0.5817,
+        "fwer_full": 0.1429,
+        "fwer_no_kinship": 0.5714,
+        "fwer_iid_perm": 0.1429,
+        "fwer_full_post_quarantine": 0.0,
+        "elapsed_s": 75.4
+      },
+      "BDQ": {
+        "n_obs": 5137,
+        "n_panels_tested": 7,
+        "floor_frac": 0.1705,
+        "ceil_frac": 0.0016,
+        "h2_lro": 0.7459,
+        "fwer_full": 0.1429,
+        "fwer_no_kinship": 0.8571,
+        "fwer_iid_perm": 0.2857,
+        "fwer_full_post_quarantine": 0.0,
+        "elapsed_s": 65.6
+      }
+    },
+    "ci_full": {
+      "point": 0.1714,
+      "ci_lo_95": 0.0571,
+      "ci_hi_95": 0.2857,
+      "n_panels": 7
+    },
+    "ci_no_kinship": {
+      "point": 0.6857,
+      "ci_lo_95": 0.4857,
+      "ci_hi_95": 0.8857,
+      "n_panels": 7
+    },
+    "ci_iid_perm": {
+      "point": 0.2286,
+      "ci_lo_95": 0.1429,
+      "ci_hi_95": 0.3143,
+      "n_panels": 7
+    },
+    "ci_full_post_quarantine": {
+      "point": 0.0286,
+      "ci_lo_95": 0.0,
+      "ci_hi_95": 0.0857,
+      "n_panels": 7
+    }
+  },
+  "synthetic_independent": {
+    "m_syn": 500,
+    "n": 882,
+    "loci": [
+      "porB_mut",
+      "mtrR_mut",
+      "gyrA_91",
+      "parC_87",
+      "mosaic_penA",
+      "pbp2_542_551",
+      "mosaic_mtrp",
+      "mosaic_mtrD_baps",
+      "rRNA23S_2611",
+      "pbp1_421"
+    ],
+    "planted_additive_loci": [
+      "porB_mut",
+      "mtrR_mut"
+    ],
+    "hits_raw": 269,
+    "fwer_raw": 0.538,
+    "wilson_95ci_raw": [
+      0.4942,
+      0.5812
+    ],
+    "fwer_post_quarantine": 0.0,
+    "wilson_95ci_post_quarantine": [
+      0.0,
+      0.0076
+    ],
+    "exact_binomial_se_at_005": 0.0097,
+    "elapsed_s": 129.9
+  },
+  "oracle_fails": {
+    "oracle1_no_kinship": {
+      "fwer_toggled": 0.6857,
+      "fwer_safeguard_on": 0.1714,
+      "n_units": "7 panels x 5 drugs (real M. tb DEV)",
+      "pass_gt_050": true
+    },
+    "oracle2_iid_perm": {
+      "fwer_toggled": 0.2286,
+      "fwer_safeguard_on": 0.1714,
+      "n_units": "7 panels x 5 drugs (real M. tb DEV)",
+      "pass_gt_050": false
+    },
+    "oracle3_no_main_projection": {
+      "fwer_toggled": 1.0,
+      "fwer_safeguard_on": 0.0,
+      "n_reps": 100,
+      "pass_gt_050": true
+    },
+    "oracle4_gaussian_mvn": {
+      "fwer_toggled": 0.97,
+      "fwer_safeguard_on": 0.0,
+      "n_reps": 100,
+      "pass_gt_050": true
+    },
+    "oracle5_no_identifiability_gate": {
+      "fwer_toggled": 1.0,
+      "fwer_safeguard_on": 0.0,
+      "n_reps": 100,
+      "eff_clades_planted_pair": 1.55,
+      "note": "planted clade shift coincides exactly with the (1,1) cell",
+      "pass_gt_050": true
+    }
+  },
+  "elapsed_s": 604.5
+}

@@ -1,0 +1,54 @@
+{
+  "core_stat_eval_loc_non_exempt": 752,
+  "core_stat_hard_cap": 500,
+  "within_core_cap": false,
+  "red_trigger_loc_cap": true,
+  "exempt_ojr_pass0_loc": 397,
+  "io_bookkeeping_loc": 1203,
+  "by_file": {
+    "cp0_baselines.py": {
+      "category": "exempt_ojr_42c55d2",
+      "loc": 117
+    },
+    "cp0_fetch_data.py": {
+      "category": "io_bookkeeping",
+      "loc": 142
+    },
+    "cp0_loc_count.py": {
+      "category": "io_bookkeeping",
+      "loc": 62
+    },
+    "cp0_mtb_genotypes.py": {
+      "category": "io_bookkeeping",
+      "loc": 115
+    },
+    "cp0_null_panel.py": {
+      "category": "exempt_ojr_42c55d2",
+      "loc": 280
+    },
+    "cp0_power_core.py": {
+      "category": "core_stat_non_exempt",
+      "loc": 157
+    },
+    "cp0_splits_and_power.py": {
+      "category": "io_bookkeeping",
+      "loc": 541
+    },
+    "cp0_verify_datasets.py": {
+      "category": "io_bookkeeping",
+      "loc": 277
+    },
+    "cp0_verify_parity.py": {
+      "category": "core_stat_non_exempt",
+      "loc": 118
+    },
+    "cp0_write_registry.py": {
+      "category": "io_bookkeeping",
+      "loc": 66
+    },
+    "weft_epi_core.py": {
+      "category": "core_stat_non_exempt",
+      "loc": 477
+    }
+  }
+}
