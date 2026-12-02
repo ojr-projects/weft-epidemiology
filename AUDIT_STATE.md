@@ -4,12 +4,12 @@
 
 ## Current Status
 - **Track:** `weft-epidemiology` (`WEFT-Epidemiology`) — New post-Meta-Plan track following `docs/META_PLAN.md` §2 Layer-1 NumPy/SciPy prototype pattern (Tracks 2/3/5 precedent).
-- **Current Checkpoint:** **`CP0` REACHED — HALTED FOR AUDIT (2026-12-02).** CP0 executed by stand-in implementer (Claude, at O.J.R.'s request) after Gemini Neon left it incomplete; see `docs/audit/HANDOFF_CP0.md`. **Gate 1 = `FAIL`** (synthetic raw `α_syn` > 0.065; oracle `--iid-perm` did not inflate; real-panel clause not evaluable — only 7 of 100 pre-registered neutral panels exist). Several open methodological issues are listed for Claude Fable.
-- **AUDIT_DEBT:** **`RED — HALT & REQUEST AUDIT`** *(triggers: `CP0` checkpoint reached; non-exempt core stat/eval LOC `752 > 500`; `4 >= 3` real-data result tables; Steers 13–14 still awaiting Fable verification. No `CP1` work started.)*
-- **Last Audited Commit:** `566f8de` *(Pass 1 verification — Steers 1–12 closed; O.J.R. exemption recorded @ `42c55d2` — 2026-12-02)*
-- **Frozen Engine Reference:** `../WEFT` @ `587df09` (`WEFT v1.0.0`, strictly read-only; used in Stage 1 solely as diagonal/uncorrelated weighted-ANOVA parity oracle)
-- **Compute Target:** Local macOS (10 cores / 16 GB RAM; hard local ceiling **`<= 8T / 1h`**, `< 12 GB` RAM, `< 15 GB` raw scratch — tightened from `META_PLAN.md` §4.1's 24T WSL2 ceiling to avoid oversubscribing 10 cores; escalate bigger jobs to AWS EC2 spot)
-- **VAULT_FINAL Status:** `SEALED` *(Must remain strictly untouched until `CP3` is signed off!)*
+- **Current Checkpoint:** **`CLOSED / ARCHIVED AT CP0` (2026-12-02).** `CP0` executed @ `bf54f82` (`docs/audit/HANDOFF_CP0.md`); **Gate 1 = `FAIL`** (synthetic raw `α_syn = 0.538 > 0.065`; `oracle2_iid_perm = 0.229 <= 0.50`; only `7` of `100` pre-registered neutral *M. tb* panels exist; diagnostic raw FWER `0.171` vs Gaussian LMM `0.086`) AND `CP0` abort rules eliminated `0/5` *N. gonorrhoeae* arms, *S. pneumoniae*, and `0/3` primary *M. tb* masking controls (rendering Gate 3 structurally unsatisfiable). Per O.J.R. decision, track closed cleanly via [`KILL_REPORT.md`](KILL_REPORT.md) with zero `CP1` discovery and zero Stage-2 Rust code.
+- **AUDIT_DEBT:** **`ARCHIVED — TRACK CLOSED AT CP0`** *(no `CP1`–`CP4` work; `VAULT_FINAL` permanently sealed)*
+- **Last Audited Commit:** `566f8de` *(Pass 1 verification — Steers 1–12 closed; O.J.R. exemption recorded @ `42c55d2`; `CP0` closed directly into `KILL_REPORT.md` @ `bf54f82` — 2026-12-02)*
+- **Frozen Engine Reference:** `../WEFT` @ `587df09` (`WEFT v1.0.0`, strictly read-only; never forked)
+- **Compute Target:** Local macOS (10 cores / 16 GB RAM)
+- **VAULT_FINAL Status:** `SEALED — NEVER OPENED` *(Permanently unopened for this closed track; *M. tb* vault genotypes used only for MIC-blind `<=50`-SNP atomic component assignment)*
 
 ## Quantitative Debt Counters (Reset to 0 Only After Named Audit Clears)
 | Trigger | Current | Hard Cap (`RED` Halt) | Notes |
@@ -26,11 +26,11 @@
 |---|---|---|---|---|
 | **`Pass 0`** | Pre-`CP0` planning, mathematical spec, scope & split-design audit | `AUDITED (12 steers)` | `4301018` | `docs/audit/HANDOFF_PASS0.md` |
 | **`Pass 1`** | Verification of Steers 1–12 pre-registration fixes (O.J.R. exemption @ `42c55d2`) | **`AUDITED — CP0 AUTHORIZED`** | `566f8de` | `docs/audit/HANDOFF_PASS1.md` |
-| **`CP0`** | Live data verification (`< 15 GB`), `WEFT v1.0.0` diagonal parity, atomic clade-blocked 3-way splits, `MDE_80%` abort rules & Gate 1 real-genome null + 5 oracle-fails | **`REACHED — HALTED, AWAITING FABLE CP0 AUDIT`** (Gate 1 `FAIL`) | pending (CP0 commit on `main` after `7cd837d`) | `docs/audit/HANDOFF_CP0.md` |
-| **`CP1`** | 48-hour Zero-Rust real-data kill-gate smoke verdict (Pillar 1 only: Gates 2, 3 & exhaustive Gate 4) | `LOCKED (needs CP0)` | — | — |
-| **`CP2`** | Stage-2 `weft-epi` Rust build (Full-Go survivors only), Pillar 2 `CP0`-equivalent power/null check, `< 1e-8` parity & multi-screen nulls | `LOCKED (needs CP1)` | — | — |
-| **`CP3`** | Full `DEV`/`VAL_DEV` discovery, clinical AMR predictor audits, Pillar 2 confirmation, comparators & power certificates | `LOCKED (needs CP2)` | — | — |
-| **`CP4`** | Single-shot `VAULT_FINAL` confirmation + Sense Audit + Methods equation-to-code check | `LOCKED (needs CP3)` | — | — |
+| **`CP0`** | Live data verification (`< 15 GB`), `WEFT v1.0.0` diagonal parity, atomic clade-blocked 3-way splits, `MDE_80%` abort rules & Gate 1 real-genome null + 5 oracle-fails | **`CLOSED AT CP0 (KILL)`** (Gate 1 `FAIL`; abort cascade) | `bf54f82` | `KILL_REPORT.md` |
+| **`CP1`** | 48-hour Zero-Rust real-data kill-gate smoke verdict (Pillar 1 only: Gates 2, 3 & exhaustive Gate 4) | `CANCELLED (closed at CP0)` | — | — |
+| **`CP2`** | Stage-2 `weft-epi` Rust build (Full-Go survivors only), Pillar 2 `CP0`-equivalent power/null check, `< 1e-8` parity & multi-screen nulls | `CANCELLED (closed at CP0)` | — | — |
+| **`CP3`** | Full `DEV`/`VAL_DEV` discovery, clinical AMR predictor audits, Pillar 2 confirmation, comparators & power certificates | `CANCELLED (closed at CP0)` | — | — |
+| **`CP4`** | Single-shot `VAULT_FINAL` confirmation + Sense Audit + Methods equation-to-code check | `CANCELLED (closed at CP0)` | — | — |
 
 ## Active & Historical Steer Triage
 *(Claude Fable tags each steer `[BLOCKING]` or `[WORDING]` in `docs/audit/AUDIT_LOG.md`; the tag stands unless O.J.R. overrides it here or marks it `[WAIVED — O.J.R.]`. Steers stay `OPEN` until verified closed by Claude Fable.)*

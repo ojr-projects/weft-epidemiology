@@ -1,8 +1,8 @@
-# WEFT-Epidemiology
+# WEFT-Epidemiology *(Closed at `CP0` — See [`KILL_REPORT.md`](KILL_REPORT.md))*
 
 **Phylogenetically Calibrated AMR Model Residual Auditing & Interval-Censored MIC Epistasis**
 
-*Part of the broader [WEFT](https://github.com/ojr-projects/WEFT) (`v1.0.0`) research ecosystem (new post-Meta-Plan track). Initialized 2026-12-02 following source-paper feasibility analyses of Skwark et al. (2017, [DOI: 10.1371/journal.pgen.1006508](https://doi.org/10.1371/journal.pgen.1006508)) and Wadsworth et al. (2018, [DOI: 10.1128/mBio.01419-18](https://doi.org/10.1128/mBio.01419-18)), three pre-Pass-0 adversarial reviews (`docs/PRE_PASS0_REVIEWS.md`), and Claude Fable's Pass 0 audit (`docs/audit/AUDIT_LOG.md`, anchored at `4301018`).*
+*Part of the broader [WEFT](https://github.com/ojr-projects/WEFT) (`v1.0.0`) research ecosystem (new post-Meta-Plan track). Initialized 2026-12-02, audited across Passes 0–1 (`docs/audit/AUDIT_LOG.md`), and **closed cleanly at `CP0` on 2026-12-02** after Gate 1 failed and `CP0` power/abort rules eliminated all *N. gonorrhoeae* arms, *S. pneumoniae*, and all primary *M. tb* masking controls. Zero `CP1` discovery, zero Stage-2 Rust code, and `VAULT_FINAL` permanently sealed. See [`KILL_REPORT.md`](KILL_REPORT.md).*
 
 ---
 
