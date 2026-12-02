@@ -24,8 +24,8 @@
 - **Steer 12 `[WORDING]`:** Added discriminativeness requirement on `rpoB × rpoC` ($\ge 1$ toggle-off oracle or Gate-4 incumbent must call it at `p_adj <= 0.05` while Pillar 1 stays null, else logged strictly as `UNINFORMATIVE` with zero Gate-4(iii) credit).
 - **DOI Note:** Replaced local `../papers/` links in `README.md` with permanent DOIs.
 
-## 3. Single Remaining Decision for O.J.R.
-Confirm (yes/no) the narrowed Pass-0 debt-cap exemption in `AUDIT_STATE.md`: exempting **only** the two Gate-4 incumbent comparators (20-line Gaussian LMM, 30-line HC3 LMM) and the `CP0` real-genome null/oracle diagnostic driver from the 2-estimator / 500-LOC caps (zero Pillar-2 exemption needed since Pillar 2 is deferred).
+## 3. O.J.R. Pass-0 Triage Decision (Recorded 2026-12-02)
+**APPROVED BY O.J.R.:** The narrowed Stage-1A debt-cap exemption in `AUDIT_STATE.md` is granted — exempting **only** (i) the two Gate-4 incumbent comparators (20-line Gaussian LMM, 30-line HC3 LMM) and (ii) the `CP0` real-genome null/oracle diagnostic driver from the 2-estimator / 500-LOC caps (nothing else exempted; Pillar 2 remains deferred until Pillar 1 clears Gate 4).
 
 ## 4. Copy-Paste Prompt for Claude Fable (Pass 1 Verification)
 ```text

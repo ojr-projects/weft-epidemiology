@@ -14,7 +14,7 @@
 ## Quantitative Debt Counters (Reset to 0 Only After Named Audit Clears)
 | Trigger | Current | Hard Cap (`RED` Halt) | Notes |
 |---|---:|---:|---|
-| New statistical estimators / modes since last audit | `0` | `2` | **Narrowed Pass-0 O.J.R. Exception Request (Per Fable Steer 10):** Pillar 2 (`Phylo-Origin-WEFT`) is deferred to Stage 1B/Stage 2 (strictly gated on Pillar 1 clearing Gate 4), leaving Stage 1A with **1 core estimator (`LMM-Residual WEFT`)** — strictly inside the 2-estimator cap! Requesting explicit O.J.R. sign-off exempting **only** (i) the two Gate-4 incumbent comparators (20-line Gaussian LMM, 30-line HC3 LMM) and (ii) the `CP0` real-genome null/oracle diagnostic driver from the estimator/LOC caps. Zero Pillar-2 exemption requested. |
+| New statistical estimators / modes since last audit | `0` | `2` | **O.J.R. Approved Exemption (2026-12-02, Endorsed by Fable Steer 10):** Pillar 2 (`Phylo-Origin-WEFT`) is deferred to Stage 1B/Stage 2 (strictly gated on Pillar 1 clearing Gate 4), leaving Stage 1A with **1 core estimator (`LMM-Residual WEFT`)**. O.J.R. explicitly exempted **only** (i) the two Gate-4 incumbent comparators (20-line Gaussian LMM, 30-line HC3 LMM) and (ii) the `CP0` real-genome null/oracle diagnostic driver from the 2-estimator / 500-LOC caps (nothing else exempted). |
 | Core statistical / evaluation LOC added since last audit | `0` | `500` | Zero Python/Rust code written yet; `pilot/` contains `.gitkeep` only |
 | Distinct real-data discovery / benchmark tables since last audit | `0` | `3` | Zero real data inspected or downloaded yet |
 | Unresolved `[BLOCKING]` / `[WORDING]` steers | `12` | `1` | **Over cap (`RED`).** All 12 Pass-0 steers (Steers 1–9 `[BLOCKING]`, 10–12 `[WORDING]`) addressed in Pass-1 commit; awaiting Claude Fable verification (`OPEN` until verified closed). |
@@ -24,7 +24,7 @@
 | Checkpoint | Gate | Status | Audited Commit | Handoff Doc |
 |---|---|---|---|---|
 | **`Pass 0`** | Pre-`CP0` planning, mathematical spec, scope & split-design audit | `AUDITED (12 steers)` | `4301018` | `docs/audit/HANDOFF_PASS0.md` |
-| **`Pass 1`** | Verification of Steers 1–12 pre-registration fixes + narrowed O.J.R. comparator/diagnostic exemption | `HALT — AUDIT REQUESTED` | — | `docs/audit/HANDOFF_PASS1.md` |
+| **`Pass 1`** | Verification of Steers 1–12 pre-registration fixes (O.J.R. comparator/diagnostic exemption recorded 2026-12-02) | `HALT — AUDIT REQUESTED` | — | `docs/audit/HANDOFF_PASS1.md` |
 | **`CP0`** | Live data verification (`< 15 GB`), `WEFT v1.0.0` diagonal parity, atomic clade-blocked 3-way splits, `MDE_80%` abort rules & Gate 1 real-genome null + 5 oracle-fails | `LOCKED (needs Pass 1)` | — | — |
 | **`CP1`** | 48-hour Zero-Rust real-data kill-gate smoke verdict (Pillar 1 only: Gates 2, 3 & exhaustive Gate 4) | `LOCKED (needs CP0)` | — | — |
 | **`CP2`** | Stage-2 `weft-epi` Rust build (Full-Go survivors only), Pillar 2 `CP0`-equivalent power/null check, `< 1e-8` parity & multi-screen nulls | `LOCKED (needs CP1)` | — | — |
